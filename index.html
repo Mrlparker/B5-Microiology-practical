@@ -1,0 +1,3328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B5 Microbiology Required Practical — GCSE Biology | St Peter's C of E Aided School</title>
+<style>
+  :root {
+    --banner-green: #8ED973;
+    --mid-green-top: #56ae39;
+    --mid-green-bot: #3e8e26;
+    --dark-green-top: #3b8922;
+    --dark-green-bot: #2d6f1b;
+    --bg-slate: #f1f5f9;
+    --card-bg: #ffffff;
+    --border-subtle: #cbd5e1;
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --accent-blue: #0284c7;
+    --amber-top: #f59e0b;
+    --amber-bot: #d97706;
+    --success-bg: #dcfce7;
+    --success-border: #16a34a;
+    --success-text: #14532d;
+    --error-bg: #fee2e2;
+    --error-border: #dc2626;
+    --error-text: #7f1d1d;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-slate);
+    color: var(--text-main);
+    line-height: 1.45;
+    min-height: 100vh;
+  }
+
+  /* =========================================================
+     1. UNIFIED ST PETER'S HEADER BANNER (#8ED973)
+     ========================================================= */
+  .school-banner {
+    background-color: var(--banner-green);
+    color: #ffffff;
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    border-bottom: 3px solid #72c156;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+  }
+
+  .banner-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  /* No background box behind crest as specified */
+  .school-crest {
+    width: 50px;
+    height: 56px;
+    object-fit: contain;
+    flex-shrink: 0;
+    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.18));
+  }
+
+  .school-title-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .school-name {
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+  }
+
+  .title-badges-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .practical-badge {
+    background: linear-gradient(180deg, var(--mid-green-top), var(--mid-green-bot));
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1.05rem;
+    padding: 5px 14px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(255, 255, 255, 0.55);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.14);
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.16);
+  }
+
+  .spec-pill {
+    background: linear-gradient(180deg, var(--dark-green-top), var(--dark-green-bot));
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.82rem;
+    padding: 5px 12px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(255, 255, 255, 0.45);
+    letter-spacing: 0.02em;
+  }
+
+  .banner-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .btn-quick-run {
+    background: linear-gradient(180deg, var(--dark-green-top), var(--dark-green-bot));
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.86rem;
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: 1.5px solid rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    transition: transform 0.15s ease, filter 0.15s ease;
+  }
+
+  .btn-quick-run:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+  }
+
+  .btn-exam-practice {
+    background: linear-gradient(180deg, var(--amber-top), var(--amber-bot));
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.9rem;
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: 2px solid #ffffff;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 3px 8px rgba(180, 83, 9, 0.35);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .btn-exam-practice:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 12px rgba(180, 83, 9, 0.45);
+  }
+
+  .q-badge {
+    background: #ffffff;
+    color: #b45309;
+    font-weight: 900;
+    font-size: 0.8rem;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* =========================================================
+     2. VARIABLES STRIP & STACKED FRACTION EQUATIONS
+     ========================================================= */
+  .page-container {
+    max-width: 1460px;
+    margin: 0 auto;
+    padding: 14px 16px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .variables-strip {
+    background: var(--card-bg);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 12px 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  }
+
+  .var-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #3e8e26;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 0.83rem;
+  }
+
+  .var-box.dep {
+    border-left-color: #0284c7;
+  }
+
+  .var-box.ctrl {
+    border-left-color: #d97706;
+  }
+
+  .var-box.eq {
+    border-left-color: #7c3aed;
+    background: #faf5ff;
+  }
+
+  .var-label {
+    font-weight: 800;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #334155;
+    margin-bottom: 3px;
+  }
+
+  /* Stacked Fraction Formatting */
+  .frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 4px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    line-height: 1.15;
+  }
+
+  .frac-num {
+    border-bottom: 1.5px solid currentColor;
+    padding: 0 4px 2px;
+    text-align: center;
+  }
+
+  .frac-den {
+    padding: 2px 4px 0;
+    text-align: center;
+  }
+
+  .eq-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    margin-top: 4px;
+    font-size: 0.83rem;
+    font-weight: 600;
+    color: #1e293b;
+  }
+
+  /* =========================================================
+     3. MAIN WORKSPACE GRID (LAB BENCH + SIDEBAR CHECKLIST)
+     ========================================================= */
+  .workspace-grid {
+    display: grid;
+    grid-template-columns: 1fr 330px;
+    gap: 14px;
+    align-items: start;
+  }
+
+  @media (max-width: 1080px) {
+    .workspace-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.05);
+    overflow: hidden;
+  }
+
+  .card-header {
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 10px 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .card-title {
+    font-weight: 800;
+    font-size: 0.96rem;
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .card-subtitle {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .canvas-wrapper {
+    position: relative;
+    width: 100%;
+    background: #e2e8f0;
+  }
+
+  #labCanvas {
+    display: block;
+    width: 100%;
+    height: 430px;
+    cursor: grab;
+    touch-action: none;
+  }
+
+  #labCanvas:active {
+    cursor: grabbing;
+  }
+
+  .bench-toolbar {
+    padding: 12px 14px;
+    background: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .step-buttons-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .bench-btn {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1.5px solid #cbd5e1;
+    background: #f8fafc;
+    color: #1e293b;
+    font-weight: 700;
+    font-size: 0.82rem;
+    cursor: pointer;
+    transition: all 0.16s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .bench-btn:hover:not(:disabled) {
+    background: #e2e8f0;
+    border-color: #94a3b8;
+  }
+
+  .bench-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .bench-btn.completed {
+    background: #dcfce7;
+    border-color: #16a34a;
+    color: #14532d;
+  }
+
+  .bench-btn.primary-action {
+    background: #0284c7;
+    border-color: #0369a1;
+    color: #ffffff;
+  }
+
+  .bench-btn.primary-action:hover:not(:disabled) {
+    background: #0369a1;
+  }
+
+  .bench-btn.reset-btn {
+    background: #fff1f2;
+    border-color: #fda4af;
+    color: #be123c;
+    margin-left: auto;
+  }
+
+  /* Strong Pulsing Guidance Animation (pulse-next) */
+  @keyframes pulseNextStrong {
+    0% {
+      transform: scale(1);
+      box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.78);
+    }
+    55% {
+      transform: scale(1.045);
+      box-shadow: 0 0 0 11px rgba(22, 163, 74, 0);
+    }
+    100% {
+      transform: scale(1);
+      box-shadow: 0 0 0 0 rgba(22, 163, 74, 0);
+    }
+  }
+
+  .pulse-next {
+    animation: pulseNextStrong 1.45s infinite ease-in-out !important;
+    border-color: #16a34a !important;
+    background: #15803d !important;
+    color: #ffffff !important;
+    font-weight: 800 !important;
+  }
+
+  .disc-tray-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 8px;
+    border-top: 1px dashed #cbd5e1;
+  }
+
+  .disc-selector-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .disc-chip {
+    padding: 5px 10px;
+    border-radius: 999px;
+    border: 1.5px solid #94a3b8;
+    background: #ffffff;
+    font-size: 0.79rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s ease;
+  }
+
+  .disc-chip.selected {
+    border-color: #0284c7;
+    background: #e0f2fe;
+    color: #0c4a6e;
+    box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.25);
+  }
+
+  .disc-chip.placed {
+    border-style: solid;
+  }
+
+  .dot-swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+
+  .toggles-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    font-size: 0.81rem;
+    font-weight: 600;
+    color: #334155;
+  }
+
+  .toggles-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+  }
+
+  /* =========================================================
+     4. SIDEBAR STUDENT METHOD CHECKLIST & SAFETY CARD
+     ========================================================= */
+  .checklist-body {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .checklist-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1.5px solid #e2e8f0;
+    background: #f8fafc;
+    font-size: 0.81rem;
+    transition: all 0.2s ease;
+  }
+
+  .checklist-item.done {
+    background: #f0fdf4;
+    border-color: #86efac;
+    color: #14532d;
+  }
+
+  .checklist-item.active-step {
+    background: #ecfdf5;
+    border-color: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.18);
+  }
+
+  .check-box-icon {
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+    border: 2px solid #94a3b8;
+    background: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 0.78rem;
+    flex-shrink: 0;
+    margin-top: 1px;
+    color: transparent;
+  }
+
+  .checklist-item.done .check-box-icon {
+    background: #16a34a;
+    border-color: #16a34a;
+    color: #ffffff;
+  }
+
+  .checklist-item.active-step .check-box-icon {
+    border-color: #16a34a;
+  }
+
+  .safety-banner {
+    margin: 0 12px 12px;
+    padding: 9px 11px;
+    border-radius: 8px;
+    background: #fffbeb;
+    border: 1px solid #fcd34d;
+    font-size: 0.78rem;
+    color: #78350f;
+  }
+
+  .status-toast {
+    padding: 8px 12px;
+    background: #eff6ff;
+    border-top: 1px solid #bfdbfe;
+    color: #1e3a8a;
+    font-size: 0.81rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  /* =========================================================
+     5. BOTTOM GRID: RESULTS TABLE & LIVE LINKED BAR CHART
+     ========================================================= */
+  .data-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 14px;
+    align-items: start;
+  }
+
+  @media (max-width: 1120px) {
+    .data-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .table-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn-check-answers {
+    background: linear-gradient(180deg, #16a34a, #15803d);
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.83rem;
+    padding: 6px 13px;
+    border-radius: 8px;
+    border: 1.5px solid #14532d;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(22, 163, 74, 0.25);
+  }
+
+  .btn-check-answers:hover {
+    filter: brightness(1.07);
+  }
+
+  .btn-secondary-sm {
+    background: #ffffff;
+    color: #334155;
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    cursor: pointer;
+  }
+
+  .btn-secondary-sm:hover {
+    background: #f1f5f9;
+  }
+
+  .table-scroll {
+    overflow-x: auto;
+  }
+
+  table.results-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.82rem;
+  }
+
+  table.results-table th {
+    background: #f1f5f9;
+    color: #0f172a;
+    font-weight: 800;
+    padding: 8px 7px;
+    border-bottom: 2px solid #cbd5e1;
+    border-right: 1px solid #e2e8f0;
+    text-align: center;
+    vertical-align: middle;
+  }
+
+  table.results-table th:first-child {
+    text-align: left;
+    padding-left: 12px;
+  }
+
+  table.results-table td {
+    padding: 7px 6px;
+    border-bottom: 1px solid #e2e8f0;
+    border-right: 1px solid #f1f5f9;
+    text-align: center;
+    vertical-align: middle;
+  }
+
+  table.results-table td:first-child {
+    text-align: left;
+    padding-left: 12px;
+    font-weight: 700;
+  }
+
+  table.results-table tr.anomaly-row {
+    background-color: #fff7ed;
+    opacity: 0.75;
+  }
+
+  .num-input {
+    width: 68px;
+    padding: 5px 6px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.82rem;
+    color: #0f172a;
+    background: #ffffff;
+    transition: border-color 0.15s, background-color 0.15s;
+  }
+
+  .num-input:focus {
+    outline: none;
+    border-color: #0284c7;
+    box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.2);
+  }
+
+  .num-input.calc-field {
+    background: #f8fafc;
+    border-style: dashed;
+    border-color: #94a3b8;
+  }
+
+  .num-input.valid-ans {
+    background: var(--success-bg) !important;
+    border: 1.5px solid var(--success-border) !important;
+    color: var(--success-text) !important;
+  }
+
+  .num-input.invalid-ans {
+    background: var(--error-bg) !important;
+    border: 1.5px solid var(--error-border) !important;
+    color: var(--error-text) !important;
+  }
+
+  .feedback-bar {
+    padding: 9px 14px;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    font-size: 0.81rem;
+    color: #334155;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #graphCanvas {
+    display: block;
+    width: 100%;
+    height: 310px;
+    background: #ffffff;
+  }
+
+  .conclusion-box {
+    padding: 10px 14px;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+  }
+
+  .conclusion-box select {
+    padding: 5px 9px;
+    border-radius: 6px;
+    border: 1.5px solid #cbd5e1;
+    font-weight: 700;
+    font-size: 0.81rem;
+    background: #ffffff;
+  }
+
+  /* =========================================================
+     6. SCROLLABLE EXAM QUESTION PRACTISE MODAL (max-height: 90vh)
+     ========================================================= */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.62);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 9999;
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+  }
+
+  .modal-dialog {
+    background: #ffffff;
+    width: 100%;
+    max-width: 740px;
+    max-height: 90vh;
+    border-radius: 14px;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.35);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 2px solid #8ED973;
+  }
+
+  .modal-header {
+    background: linear-gradient(180deg, var(--mid-green-top), var(--mid-green-bot));
+    color: #ffffff;
+    padding: 13px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+  }
+
+  .modal-header h2 {
+    font-size: 1.05rem;
+    font-weight: 800;
+  }
+
+  .btn-close-modal {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1.5px solid #ffffff;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .modal-body {
+    padding: 16px 18px;
+    overflow-y: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .exam-q-card {
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 12px 14px;
+    background: #f8fafc;
+    flex-shrink: 0;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .exam-q-title {
+    font-weight: 800;
+    font-size: 0.88rem;
+    color: #0f172a;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .marks-pill {
+    background: #e2e8f0;
+    color: #1e293b;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+
+  .exam-textarea {
+    width: 100%;
+    min-height: 58px;
+    padding: 8px 10px;
+    border: 1.5px solid #94a3b8;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.83rem;
+    resize: vertical;
+    background: #ffffff;
+  }
+
+  .exam-textarea:focus {
+    outline: none;
+    border-color: #0284c7;
+  }
+
+  .btn-check-ms {
+    align-self: flex-start;
+    background: linear-gradient(180deg, var(--amber-top), var(--amber-bot));
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.81rem;
+    padding: 6px 13px;
+    border-radius: 8px;
+    border: 1.5px solid #b45309;
+    cursor: pointer;
+  }
+
+  .mark-scheme-box {
+    display: none;
+    background: #f0fdf4;
+    border: 1.5px solid #16a34a;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 0.81rem;
+    color: #14532d;
+  }
+
+  .mark-scheme-box.visible {
+    display: block;
+  }
+
+  .kw-feedback {
+    margin-top: 6px;
+    padding-top: 6px;
+    border-top: 1px dashed #86efac;
+    font-weight: 700;
+    color: #065f46;
+  }
+</style>
+</head>
+<body>
+
+<!-- =========================================================
+     1. UNIFIED ST PETER'S UPPER BANNER
+     ========================================================= -->
+<header class="school-banner">
+  <div class="banner-left">
+    <!-- Official St Peter's Church of England Aided School Crest from spexe.org (No background box, with offline SVG fallback) -->
+    <img
+      class="school-crest"
+      src="https://www.spexe.org/images/logo.png"
+      alt="St Peter's Church of England Aided School Crest"
+      onerror="
+        if (!this.dataset.try) { this.dataset.try = '1'; this.src = 'https://www.spexe.org/images/crest.png'; }
+        else if (this.dataset.try === '1') { this.dataset.try = '2'; this.src = 'https://www.spexe.org/assets/images/logo.png'; }
+        else if (this.dataset.try === '2') { this.dataset.try = '3'; this.src = 'https://www.spexe.org/images/theme/logo.png'; }
+        else { this.style.display = 'none'; document.getElementById('crestFallbackSvg').style.display = 'block'; }
+      "
+    />
+    <svg id="crestFallbackSvg" class="school-crest" style="display:none;" viewBox="0 0 100 112" xmlns="http://www.w3.org/2000/svg" aria-label="St Peter's Church of England Aided School Crest">
+      <path d="M10 8 H90 V54 C90 82 50 104 50 104 C50 104 10 82 10 54 Z" fill="#1e3a8a" stroke="#ffffff" stroke-width="4.5"/>
+      <path d="M16 14 H84 V53 C84 77 50 96 50 96 C50 96 16 77 16 53 Z" fill="none" stroke="#facc15" stroke-width="2"/>
+      <rect x="44" y="15" width="12" height="78" fill="#ffffff"/>
+      <rect x="17" y="44" width="66" height="12" fill="#ffffff"/>
+      <g stroke="#facc15" stroke-width="4" stroke-linecap="round" fill="none">
+        <line x1="28" y1="26" x2="72" y2="70"/>
+        <circle cx="25" cy="23" r="6" fill="#1e3a8a"/>
+        <path d="M67 65 L73 59 M71 69 L77 63"/>
+        <line x1="72" y1="26" x2="28" y2="70"/>
+        <circle cx="75" cy="23" r="6" fill="#1e3a8a"/>
+        <path d="M33 65 L27 59 M29 69 L23 63"/>
+      </g>
+      <path d="M34 76 Q50 72 50 79 Q50 72 66 76 V86 Q50 82 50 88 Q50 82 34 86 Z" fill="#facc15" stroke="#1e3a8a" stroke-width="1.5"/>
+    </svg>
+
+    <div class="school-title-group">
+      <div class="school-name">St Peter's Church of England Aided School</div>
+      <div class="title-badges-row">
+        <span class="practical-badge">B5 Microbiology Required Practical</span>
+        <span class="spec-pill">GCSE Biology</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="banner-actions">
+    <button type="button" id="btnQuickRun" class="btn-quick-run" title="Run full aseptic procedure and populate Trial 1 & Trial 2 diameters">
+      ⚡ Quick-Run All 4 Discs
+    </button>
+    <button type="button" id="btnOpenExam" class="btn-exam-practice">
+      <span class="q-badge">?</span>
+      Exam question practise
+    </button>
+  </div>
+</header>
+
+<main class="page-container">
+  <!-- =========================================================
+       2. VARIABLES STRIP & FULL-TERMINOLOGY STACKED EQUATIONS
+       ========================================================= -->
+  <section class="variables-strip" aria-label="Experimental Variables and Equations">
+    <div class="var-box">
+      <div class="var-label">Independent Variable</div>
+      <div><strong>Type of antiseptic</strong> on filter paper disc (Antiseptic A: Tea Tree Oil, Antiseptic B: Chloroxylenol, Antiseptic C: Phenolic Antiseptic, Control: Sterile Distilled Water)</div>
+    </div>
+
+    <div class="var-box dep">
+      <div class="var-label">Dependent Variable</div>
+      <div><strong>Diameter (mm)</strong> and <strong>cross-sectional area (mm²)</strong> of the clear zone of inhibition around each disc</div>
+    </div>
+
+    <div class="var-box ctrl">
+      <div class="var-label">Control Variables</div>
+      <div>Incubation temperature (<strong>25 °C</strong> maximum), incubation time (<strong>48 hours</strong>), filter paper disc diameter (<strong>6 mm</strong>), antiseptic volume (<strong>10 μL</strong>), bacterial species &amp; agar depth</div>
+    </div>
+
+    <div class="var-box eq">
+      <div class="var-label">AQA Equations (Full Terminology)</div>
+      <div class="eq-row">
+        <span>Radius of clear zone =</span>
+        <span class="frac">
+          <span class="frac-num">Diameter of clear zone</span>
+          <span class="frac-den">2</span>
+        </span>
+      </div>
+      <div class="eq-row">
+        <span>Cross-sectional area of clear zone = &pi; &times; (Radius of clear zone)<sup>2</sup> = &pi; &times;</span>
+        <span class="frac">
+          <span class="frac-num">Diameter of clear zone</span>
+          <span class="frac-den">2</span>
+        </span>
+        <span><sup>2</sup></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. VIRTUAL LAB BENCH & SIDEBAR STUDENT METHOD CHECKLIST
+       ========================================================= -->
+  <section class="workspace-grid">
+    <!-- Left: Interactive Virtual Microbiology Bench -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">
+            <span>🧫 Interactive Aseptic Technique &amp; Agar Plate Bench</span>
+          </div>
+          <div class="card-subtitle">Follow the pulsing green steps to prepare the bacterial lawn, incubate at 25 °C, and measure clear zones with the draggable ruler.</div>
+        </div>
+        <div id="stageBadge" class="spec-pill" style="font-size:0.76rem;">Stage 1 of 5: Bench Prep</div>
+      </div>
+
+      <div class="canvas-wrapper">
+        <canvas id="labCanvas" aria-label="Interactive Microbiology Lab Bench"></canvas>
+      </div>
+
+      <div class="bench-toolbar">
+        <div class="step-buttons-row">
+          <button type="button" id="btnStep1" class="bench-btn pulse-next">1. Disinfect Bench &amp; Light Bunsen</button>
+          <button type="button" id="btnStep2" class="bench-btn" disabled>2. Flame Loop &amp; Spread Lawn</button>
+          <button type="button" id="btnStep3" class="bench-btn" disabled>3. Flame Forceps &amp; Place Disc</button>
+          <button type="button" id="btnStep4" class="bench-btn" disabled>4. Tape Lid &amp; Incubate (25 °C, 48 h)</button>
+          <button type="button" id="btnLogDisc" class="bench-btn primary-action" disabled>5. Log Disc Diameter →</button>
+          <button type="button" id="btnSteriliseTools" class="bench-btn" disabled title="Demonstrate flaming the inoculating loop and ethanol-flaming the forceps">🔥 Sterilise Loop &amp; Forceps</button>
+          <button type="button" id="btnResetLab" class="bench-btn reset-btn">↺ Reset Bench</button>
+        </div>
+
+        <div class="disc-tray-bar">
+          <div class="disc-selector-group" aria-label="Filter Paper Disc Selector">
+            <span style="font-size:0.79rem; font-weight:800; color:#334155;">Select Disc (6 mm):</span>
+            <button type="button" class="disc-chip selected" data-disc="control">
+              <span class="dot-swatch" style="background:#94a3b8;"></span> Control (Water)
+            </button>
+            <button type="button" class="disc-chip" data-disc="antiA">
+              <span class="dot-swatch" style="background:#16a34a;"></span> Antiseptic A (Tea Tree)
+            </button>
+            <button type="button" class="disc-chip" data-disc="antiB">
+              <span class="dot-swatch" style="background:#0284c7;"></span> Antiseptic B (Chloroxylenol)
+            </button>
+            <button type="button" class="disc-chip" data-disc="antiC">
+              <span class="dot-swatch" style="background:#d97706;"></span> Antiseptic C (Phenolic)
+            </button>
+          </div>
+
+          <!-- Optional View Toggles (ALL unticked by default on load) -->
+          <div class="toggles-group">
+            <label>
+              <input type="checkbox" id="chkGuides">
+              Show Grid &amp; Diameter Guides
+            </label>
+            <label>
+              <input type="checkbox" id="chkVariation">
+              Realistic Experimental Variation
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="status-toast" id="benchStatus">
+        <span>👉 Next Step: Click <strong>1. Disinfect Bench &amp; Light Bunsen</strong> to sterilise the work surface and create a sterile updraft.</span>
+        <span id="rulerReadout" style="font-family:monospace; background:#dbeafe; padding:2px 8px; border-radius:6px;">Ruler Angle: 0°</span>
+      </div>
+    </div>
+
+    <!-- Right: Sidebar Student Method Checklist -->
+    <aside class="card" aria-label="Student Method Checklist">
+      <div class="card-header">
+        <div class="card-title">📋 Student Method Checklist</div>
+        <span id="checklistProgress" style="font-size:0.78rem; font-weight:800; color:#15803d;">0 / 6 Done</span>
+      </div>
+
+      <div class="checklist-body" id="methodChecklist">
+        <div class="checklist-item active-step" data-step="0">
+          <span class="check-box-icon">✓</span>
+          <div><strong>1. Disinfect &amp; Bunsen Updraft:</strong> Wipe bench with disinfectant and light Bunsen burner (roaring blue flame) to carry airborne microbes upwards.</div>
+        </div>
+        <div class="checklist-item" data-step="1">
+          <span class="check-box-icon">✓</span>
+          <div><strong>2. Aseptic Bacterial Lawn:</strong> Flame inoculating spreader until red-hot, cool, dip in <em>Micrococcus luteus</em> broth, lift Petri dish lid at 45°, and spread lawn.</div>
+        </div>
+        <div class="checklist-item" data-step="2">
+          <span class="check-box-icon">✓</span>
+          <div><strong>3. Place 4 Filter Paper Discs:</strong> Using flamed forceps, place Control (sterile water) and Antiseptics A, B, and C onto separate agar quadrants.</div>
+        </div>
+        <div class="checklist-item" data-step="3">
+          <span class="check-box-icon">✓</span>
+          <div><strong>4. Tape &amp; Invert at 25 °C:</strong> Secure lid with 2 small tape strips (allowing oxygen in), invert plate (prevents condensation dripping), and incubate 48 h at 25 °C.</div>
+        </div>
+        <div class="checklist-item" data-step="4">
+          <span class="check-box-icon">✓</span>
+          <div><strong>5. Measure Clear Zones (mm):</strong> Drag and rotate the transparent mm ruler across each clear zone of inhibition (including the 6 mm disc) and log Trial 1 &amp; Trial 2.</div>
+        </div>
+        <div class="checklist-item" data-step="5">
+          <span class="check-box-icon">✓</span>
+          <div><strong>6. Calculate Area &amp; Check:</strong> Calculate Mean Diameter, Radius, and Cross-Sectional Area (&pi; &times; Radius<sup>2</sup>) in the table, then click <strong>✓ Check Answers</strong>.</div>
+        </div>
+      </div>
+
+      <div class="safety-banner">
+        <strong>⚠️ AQA School Lab Safety:</strong> Incubate at a maximum of <strong>25 °C</strong> (never 37 °C) to prevent culturing harmful human pathogens. Do not seal the lid all the way round so anaerobic bacteria cannot grow.
+      </div>
+    </aside>
+  </section>
+
+  <!-- =========================================================
+       4. EDITABLE RESULTS TABLE & LIVE LINKED AQA BAR CHART
+       ========================================================= -->
+  <section class="data-grid">
+    <!-- Editable Results Table -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">📊 Student Results Table (Clear Zones of Inhibition)</div>
+          <div class="card-subtitle">Raw diameters log from the bench. Calculate Mean Diameter, Radius, and Cross-Sectional Area yourself, then verify!</div>
+        </div>
+        <div class="table-actions">
+          <button type="button" id="btnAutoFill" class="btn-secondary-sm" title="Fill derived columns for revision check">Auto-Fill Derived</button>
+          <button type="button" id="btnCheckAnswers" class="btn-check-answers">✓ Check Answers</button>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table class="results-table">
+          <thead>
+            <tr>
+              <th>Treatment Disc (6 mm)</th>
+              <th>Trial 1<br>Diameter (mm)</th>
+              <th>Trial 2<br>Diameter (mm)</th>
+              <th>Anomaly</th>
+              <th>
+                Mean Diameter (mm)<br>
+                <span class="frac" style="font-size:0.7rem; font-weight:600;">
+                  <span class="frac-num">Trial 1 + Trial 2</span>
+                  <span class="frac-den">2</span>
+                </span>
+              </th>
+              <th>
+                Radius (mm)<br>
+                <span class="frac" style="font-size:0.7rem; font-weight:600;">
+                  <span class="frac-num">Mean diameter</span>
+                  <span class="frac-den">2</span>
+                </span>
+              </th>
+              <th>
+                Cross-Sectional Area (mm<sup>2</sup>)<br>
+                <span style="font-size:0.7rem; font-weight:600;">&pi; &times; (Radius)<sup>2</sup></span>
+              </th>
+            </tr>
+          </thead>
+          <tbody id="resultsTableBody">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+
+      <div class="feedback-bar" id="tableFeedback">
+        <span>💡 Tip: Note that a <strong>6 mm</strong> filter paper disc with no clear zone around it has a measured diameter of <strong>6.0 mm</strong> (Area = &pi; &times; 3<sup>2</sup> &approx; <strong>28.3 mm<sup>2</sup></strong>).</span>
+      </div>
+    </div>
+
+    <!-- Live Linked AQA Bar Chart -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title" id="chartTitle">📈 Live Linked AQA Bar Chart: Cross-Sectional Area (mm²)</div>
+          <div class="card-subtitle" id="chartSubtitle">Updates live as you enter Cross-Sectional Area (or Mean Diameter) in the Results Table.</div>
+        </div>
+      </div>
+
+      <canvas id="graphCanvas" aria-label="Live Linked Bar Chart of Clear Zone Area"></canvas>
+
+      <div class="conclusion-box">
+        <label for="selMostEffective" style="font-weight:800; color:#0f172a;">Most effective antiseptic:</label>
+        <select id="selMostEffective">
+          <option value="">-- Select from graph --</option>
+          <option value="control">Control (Sterile Distilled Water)</option>
+          <option value="antiA">Antiseptic A (Tea Tree Oil)</option>
+          <option value="antiB">Antiseptic B (Chloroxylenol)</option>
+          <option value="antiC">Antiseptic C (Phenolic Antiseptic)</option>
+        </select>
+        <button type="button" id="btnCheckConclusion" class="btn-secondary-sm" style="border-color:#0284c7; color:#0369a1;">Check Conclusion</button>
+        <span id="conclusionFeedback" style="font-weight:700; font-size:0.8rem;"></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- =========================================================
+     5. SCROLLABLE EXAM QUESTION PRACTISE MODAL (max-height: 90vh)
+     ========================================================= -->
+<div class="modal-backdrop" id="examModal" role="dialog" aria-modal="true" aria-labelledby="examModalTitle">
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <h2 id="examModalTitle">📝 AQA GCSE Biology (8461) — B5 Microbiology Exam Question Practise</h2>
+      <button type="button" id="btnCloseExam" class="btn-close-modal">✕ Close</button>
+    </div>
+
+    <div class="modal-body" id="examModalBody">
+      <!-- Question 1 -->
+      <div class="exam-q-card" data-q="1">
+        <div class="exam-q-title">
+          <span>Question 1: Explain why the Petri dish lid is secured with two small strips of adhesive tape rather than sealed all the way around, and why the plate is incubated upside down.</span>
+          <span class="marks-pill">[3 marks]</span>
+        </div>
+        <textarea class="exam-textarea" placeholder="Type your AQA exam answer here..."></textarea>
+        <button type="button" class="btn-check-ms">Check Mark Scheme</button>
+        <div class="mark-scheme-box">
+          <strong>AQA Mark Scheme (3 marks):</strong>
+          <ul style="margin-left:18px; margin-top:4px;">
+            <li><strong>1 mark:</strong> Small tape strips allow <strong>oxygen / air</strong> to enter the Petri dish.</li>
+            <li><strong>1 mark:</strong> This prevents the growth of harmful <strong>anaerobic</strong> bacteria / pathogens.</li>
+            <li><strong>1 mark:</strong> Incubating upside down stops <strong>condensation</strong> falling/dripping onto the agar surface and disrupting bacterial colonies.</li>
+          </ul>
+          <div class="kw-feedback"></div>
+        </div>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="exam-q-card" data-q="2">
+        <div class="exam-q-title">
+          <span>Question 2: In a school laboratory, inoculated agar plates are incubated at a maximum temperature of 25 °C rather than 37 °C. Explain why.</span>
+          <span class="marks-pill">[2 marks]</span>
+        </div>
+        <textarea class="exam-textarea" placeholder="Type your AQA exam answer here..."></textarea>
+        <button type="button" class="btn-check-ms">Check Mark Scheme</button>
+        <div class="mark-scheme-box">
+          <strong>AQA Mark Scheme (2 marks):</strong>
+          <ul style="margin-left:18px; margin-top:4px;">
+            <li><strong>1 mark:</strong> 37 °C is human body temperature, which is the optimum temperature for dangerous <strong>human pathogens</strong> to grow.</li>
+            <li><strong>1 mark:</strong> Keeping the incubator at <strong>25 °C</strong> reduces the risk of growing harmful bacteria that could infect students.</li>
+          </ul>
+          <div class="kw-feedback"></div>
+        </div>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="exam-q-card" data-q="3">
+        <div class="exam-q-title">
+          <span>Question 3: A student measured the mean diameter of a clear zone of inhibition around Antiseptic B as <strong>22 mm</strong>. Calculate the cross-sectional area of this clear zone. Give your answer to 3 significant figures (&pi; = 3.14).</span>
+          <span class="marks-pill">[3 marks]</span>
+        </div>
+        <textarea class="exam-textarea" placeholder="Show your working and final answer in mm²..."></textarea>
+        <button type="button" class="btn-check-ms">Check Mark Scheme</button>
+        <div class="mark-scheme-box">
+          <strong>AQA Mark Scheme (3 marks):</strong>
+          <ul style="margin-left:18px; margin-top:4px;">
+            <li><strong>1 mark:</strong> Radius = Diameter &divide; 2 = 22 &divide; 2 = <strong>11 mm</strong>.</li>
+            <li><strong>1 mark:</strong> Cross-sectional area = &pi; &times; radius<sup>2</sup> = 3.14 &times; 11<sup>2</sup> = 3.14 &times; 121 = 379.94 mm<sup>2</sup>.</li>
+            <li><strong>1 mark:</strong> Rounded to 3 significant figures = <strong>380 mm<sup>2</sup></strong> (accept 380.13 / 380 mm<sup>2</sup> if using full &pi;).</li>
+          </ul>
+          <div class="kw-feedback"></div>
+        </div>
+      </div>
+
+      <!-- Question 4 -->
+      <div class="exam-q-card" data-q="4">
+        <div class="exam-q-title">
+          <span>Question 4: Explain the purpose of including a filter paper disc soaked in sterile distilled water, and state two aseptic steps taken to prevent contamination of the agar plate.</span>
+          <span class="marks-pill">[3 marks]</span>
+        </div>
+        <textarea class="exam-textarea" placeholder="Type your AQA exam answer here..."></textarea>
+        <button type="button" class="btn-check-ms">Check Mark Scheme</button>
+        <div class="mark-scheme-box">
+          <strong>AQA Mark Scheme (3 marks):</strong>
+          <ul style="margin-left:18px; margin-top:4px;">
+            <li><strong>1 mark (Control):</strong> Sterile water acts as a <strong>control</strong> to compare against and show that the antiseptic chemical (not the paper disc or water) killed/inhibited the bacteria.</li>
+            <li><strong>2 marks (Any two aseptic steps):</strong> Pass inoculating loop/spreader/forceps through a <strong>Bunsen flame</strong> until red-hot; work close to a roaring Bunsen flame (updraft); lift Petri dish lid only slightly / at <strong>45°</strong>; disinfect the work bench beforehand.</li>
+          </ul>
+          <div class="kw-feedback"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  "use strict";
+
+  try {
+    /* =========================================================
+       1. EXPERIMENTAL DATA & STATE MODEL
+       ========================================================= */
+    const TREATMENTS = [
+      {
+        id: "control",
+        name: "Control (Sterile Water)",
+        shortName: "Control (Water)",
+        color: "#64748b",
+        discTint: "#f1f5f9",
+        quadrant: 0, // Top-Left
+        baseDiameter1: 6.0, // 6 mm disc with zero clear halo
+        baseDiameter2: 6.0,
+        rxFactor: 1.0,
+        ryFactor: 1.0
+      },
+      {
+        id: "antiA",
+        name: "Antiseptic A (Tea Tree Oil)",
+        shortName: "Antiseptic A",
+        color: "#16a34a",
+        discTint: "#dcfce7",
+        quadrant: 1, // Top-Right
+        baseDiameter1: 14.0,
+        baseDiameter2: 15.0,
+        rxFactor: 1.03,
+        ryFactor: 0.97
+      },
+      {
+        id: "antiB",
+        name: "Antiseptic B (Chloroxylenol)",
+        shortName: "Antiseptic B",
+        color: "#0284c7",
+        discTint: "#e0f2fe",
+        quadrant: 2, // Bottom-Left
+        baseDiameter1: 22.0,
+        baseDiameter2: 23.0,
+        rxFactor: 0.96,
+        ryFactor: 1.04
+      },
+      {
+        id: "antiC",
+        name: "Antiseptic C (Phenolic)",
+        shortName: "Antiseptic C",
+        color: "#d97706",
+        discTint: "#fef3c7",
+        quadrant: 3, // Bottom-Right
+        baseDiameter1: 18.0,
+        baseDiameter2: 19.0,
+        rxFactor: 1.04,
+        ryFactor: 0.96
+      }
+    ];
+
+    const state = {
+      benchDisinfected: false,
+      bunsenLit: false,
+      lawnSpread: false,
+      placedDiscs: { control: false, antiA: false, antiB: false, antiC: false },
+      selectedDisc: "control",
+      tapedAndIncubated: false,
+      incubatingAnim: false,
+      incubationProgress: 0, // 0 to 1
+      dishFlipAngle: 0, // 0 = agar up, PI = inverted upside down (agar on top, lid on bottom)
+      dishFlipPhase: "", // "" | "taping" | "flipping_down" | "inverted_incubating" | "flipping_up"
+      spreaderAnim: 0, // 0 to 1
+      discDropAnim: { id: null, t: 0 },
+      // Interactive Tool Disinfection Animations
+      loopSterilised: false,
+      forcepsSterilised: false,
+      toolAnim: {
+        active: false,
+        mode: null, // 'loop_step2' | 'loop_only' | 'forceps_step3' | 'forceps_only' | 'both_demo'
+        phase: "", // 'to_flame' | 'heating' | 'cooling' | 'to_dish' | 'spreading' | 'to_ethanol' | 'ethanol_dip' | 'flame_pass' | 'pick_disc' | 'place_disc'
+        progress: 0,
+        heatGlow: 0, // 0 to 1 cherry-orange/red glow on nichrome wire
+        ethanolCoat: 0, // 0 to 1 liquid ethanol sheen on forceps tips
+        ethanolFlash: 0, // 0 to 1 brief blue ethanol ignition flash
+        rippleT: 0,
+        targetDiscId: null,
+        statusLabel: ""
+      },
+      hoverTool: null, // 'bunsen' | 'ethanol' | 'loop' | 'forceps' | null
+      showGuides: false, // Unticked by default
+      realisticVariation: false, // Unticked by default
+      // Transparent draggable/rotatable ruler in Petri dish coordinates
+      ruler: {
+        x: 0,
+        y: 0,
+        angle: 0, // radians
+        dragging: false,
+        rotating: false,
+        dragOffsetX: 0,
+        dragOffsetY: 0,
+        initialized: false
+      },
+      // Student table rows
+      rows: TREATMENTS.map(t => ({
+        id: t.id,
+        name: t.name,
+        shortName: t.shortName,
+        color: t.color,
+        t1: "",
+        t2: "",
+        anomaly: false,
+        mean: "",
+        radius: "",
+        area: "",
+        loggedCount: 0,
+        statusMean: "",
+        statusRadius: "",
+        statusArea: ""
+      })),
+      answersVerified: false
+    };
+
+    /* =========================================================
+       2. DOM REFERENCES
+       ========================================================= */
+    const labCanvas = document.getElementById("labCanvas");
+    const labCtx = labCanvas.getContext("2d");
+    const graphCanvas = document.getElementById("graphCanvas");
+    const graphCtx = graphCanvas.getContext("2d");
+
+    const btnStep1 = document.getElementById("btnStep1");
+    const btnStep2 = document.getElementById("btnStep2");
+    const btnStep3 = document.getElementById("btnStep3");
+    const btnStep4 = document.getElementById("btnStep4");
+    const btnLogDisc = document.getElementById("btnLogDisc");
+    const btnSteriliseTools = document.getElementById("btnSteriliseTools");
+    const btnResetLab = document.getElementById("btnResetLab");
+    const btnQuickRun = document.getElementById("btnQuickRun");
+    const discChips = document.querySelectorAll(".disc-chip");
+    const chkGuides = document.getElementById("chkGuides");
+    const chkVariation = document.getElementById("chkVariation");
+    const benchStatus = document.getElementById("benchStatus");
+    const stageBadge = document.getElementById("stageBadge");
+    const rulerReadout = document.getElementById("rulerReadout");
+    const methodChecklist = document.getElementById("methodChecklist");
+    const checklistProgress = document.getElementById("checklistProgress");
+
+    const resultsTableBody = document.getElementById("resultsTableBody");
+    const btnAutoFill = document.getElementById("btnAutoFill");
+    const btnCheckAnswers = document.getElementById("btnCheckAnswers");
+    const tableFeedback = document.getElementById("tableFeedback");
+
+    const chartTitle = document.getElementById("chartTitle");
+    const chartSubtitle = document.getElementById("chartSubtitle");
+    const selMostEffective = document.getElementById("selMostEffective");
+    const btnCheckConclusion = document.getElementById("btnCheckConclusion");
+    const conclusionFeedback = document.getElementById("conclusionFeedback");
+
+    const btnOpenExam = document.getElementById("btnOpenExam");
+    const btnCloseExam = document.getElementById("btnCloseExam");
+    const examModal = document.getElementById("examModal");
+
+    /* =========================================================
+       3. HELPER FUNCTIONS FOR DIAMETERS & STEP PROGRESSION
+       ========================================================= */
+    function allDiscsPlaced() {
+      return Object.values(state.placedDiscs).every(Boolean);
+    }
+
+    function getSimulatedDiameters(treatment) {
+      if (!state.realisticVariation) {
+        return {
+          d1: treatment.baseDiameter1,
+          d2: treatment.baseDiameter2
+        };
+      }
+      if (treatment.id === "control") {
+        return { d1: 6.0, d2: 6.0 };
+      }
+      const jitter1 = (Math.random() - 0.5) * 1.2;
+      const jitter2 = (Math.random() - 0.5) * 1.2;
+      return {
+        d1: Math.max(6.0, Number((treatment.baseDiameter1 + jitter1).toFixed(1))),
+        d2: Math.max(6.0, Number((treatment.baseDiameter2 + jitter2).toFixed(1)))
+      };
+    }
+
+    function updateChecklistAndGuidance() {
+      const step0Done = state.benchDisinfected && state.bunsenLit;
+      const step1Done = state.lawnSpread;
+      const step2Done = allDiscsPlaced();
+      const step3Done = state.tapedAndIncubated && state.incubationProgress >= 1;
+      const step4Done = state.rows.every(r => r.t1 !== "" && r.t2 !== "");
+      const step5Done = state.answersVerified;
+
+      const doneFlags = [step0Done, step1Done, step2Done, step3Done, step4Done, step5Done];
+      const doneCount = doneFlags.filter(Boolean).length;
+      checklistProgress.textContent = `${doneCount} / 6 Done`;
+
+      const firstIncompleteIdx = doneFlags.findIndex(f => !f);
+      methodChecklist.querySelectorAll(".checklist-item").forEach((el, idx) => {
+        el.classList.toggle("done", doneFlags[idx]);
+        el.classList.toggle("active-step", idx === firstIncompleteIdx);
+      });
+
+      [btnStep1, btnStep2, btnStep3, btnStep4, btnLogDisc, btnCheckAnswers].forEach(b => b.classList.remove("pulse-next"));
+
+      btnStep1.classList.toggle("completed", step0Done);
+      btnStep1.disabled = step0Done;
+
+      btnStep2.classList.toggle("completed", step1Done);
+      btnStep2.disabled = !step0Done || step1Done || state.toolAnim.active;
+
+      btnStep3.classList.toggle("completed", step2Done);
+      btnStep3.disabled = !step1Done || step2Done || state.toolAnim.active;
+
+      btnStep4.classList.toggle("completed", step3Done);
+      btnStep4.disabled = !step2Done || state.tapedAndIncubated || state.toolAnim.active;
+
+      btnLogDisc.disabled = !step3Done;
+      btnSteriliseTools.disabled = !step0Done || state.toolAnim.active;
+
+      // Update disc chip appearance
+      discChips.forEach(chip => {
+        const id = chip.dataset.disc;
+        chip.classList.toggle("selected", id === state.selectedDisc);
+        chip.classList.toggle("placed", state.placedDiscs[id]);
+        const baseLabel = {
+          control: "Control (Water)",
+          antiA: "Antiseptic A (Tea Tree)",
+          antiB: "Antiseptic B (Chloroxylenol)",
+          antiC: "Antiseptic C (Phenolic)"
+        }[id];
+        chip.innerHTML = `<span class="dot-swatch" style="background:${TREATMENTS.find(t => t.id === id).color};"></span> ${baseLabel}${state.placedDiscs[id] ? " ✓" : ""}`;
+      });
+
+      const statusSpan = benchStatus.firstElementChild;
+      if (state.toolAnim.active && state.toolAnim.statusLabel) {
+        statusSpan.innerHTML = `🔥 <strong>Aseptic Sterilisation Active:</strong> ${state.toolAnim.statusLabel}`;
+      } else if (!step0Done) {
+        stageBadge.textContent = "Stage 1 of 5: Bench Prep";
+        btnStep1.classList.add("pulse-next");
+        statusSpan.innerHTML = "👉 Next Step: Click <strong>1. Disinfect Bench &amp; Light Bunsen</strong> (or click the Bunsen burner on the bench) to create a sterile updraft.";
+      } else if (!step1Done) {
+        stageBadge.textContent = "Stage 2 of 5: Bacterial Lawn";
+        btnStep2.classList.add("pulse-next");
+        statusSpan.innerHTML = "👉 Next Step: Click <strong>2. Flame Loop &amp; Spread Lawn</strong> (or click the inoculating loop on the bench) to heat the loop red-hot in the blue flame before spreading bacteria.";
+      } else if (!step2Done) {
+        stageBadge.textContent = "Stage 3 of 5: Place Discs";
+        btnStep3.classList.add("pulse-next");
+        const remaining = TREATMENTS.filter(t => !state.placedDiscs[t.id]).map(t => t.shortName).join(", ");
+        statusSpan.innerHTML = `👉 Next Step: Click <strong>3. Flame Forceps &amp; Place Disc</strong> (or click the forceps/ethanol beaker/agar quadrant) to dip forceps in ethanol, flame them, and place: <strong>${remaining}</strong>.`;
+      } else if (!step3Done) {
+        stageBadge.textContent = "Stage 4 of 5: Incubate (25 °C)";
+        if (!state.tapedAndIncubated) {
+          btnStep4.classList.add("pulse-next");
+          statusSpan.innerHTML = "👉 Next Step: Click <strong>4. Tape Lid &amp; Incubate (25 °C, 48 h)</strong> to seal with 2 tape strips, invert, and incubate.";
+        } else {
+          statusSpan.innerHTML = "⏳ Incubating inverted agar plate at <strong>25 °C</strong> for 48 hours...";
+        }
+      } else if (!step4Done) {
+        stageBadge.textContent = "Stage 5 of 5: Measure Zones";
+        btnLogDisc.classList.add("pulse-next");
+        const curName = TREATMENTS.find(t => t.id === state.selectedDisc).shortName;
+        statusSpan.innerHTML = `👉 Next Step: Drag/rotate the mm ruler across <strong>${curName}</strong>'s clear zone and click <strong>5. Log Disc Diameter →</strong> (Trial 1 &amp; Trial 2).`;
+      } else if (!step5Done) {
+        stageBadge.textContent = "Analysis: Calculate Area";
+        btnCheckAnswers.classList.add("pulse-next");
+        statusSpan.innerHTML = "👉 Final Step: Calculate <strong>Mean Diameter</strong>, <strong>Radius</strong>, and <strong>Cross-Sectional Area</strong> in the table below, then click <strong>✓ Check Answers</strong>.";
+      } else {
+        stageBadge.textContent = "Practical Complete ✓";
+        statusSpan.innerHTML = "🎉 <strong>Practical Complete!</strong> All measurements and cross-sectional areas are verified. Try the <strong>Exam question practise</strong> button above!";
+      }
+    }
+
+    /* =========================================================
+       4. STEP ACTION HANDLERS
+       ========================================================= */
+    btnStep1.addEventListener("click", () => {
+      state.benchDisinfected = true;
+      state.bunsenLit = true;
+      updateChecklistAndGuidance();
+    });
+
+    /* =========================================================
+       4B. INTERACTIVE LOOP & FORCEPS DISINFECTION SEQUENCES
+       ========================================================= */
+    function runLoopDisinfection(spreadAfter) {
+      if (!state.bunsenLit) {
+        state.benchDisinfected = true;
+        state.bunsenLit = true;
+      }
+      if (state.toolAnim.active) return;
+
+      state.toolAnim.active = true;
+      state.toolAnim.mode = spreadAfter ? "loop_step2" : "loop_only";
+      state.toolAnim.heatGlow = 0;
+      state.toolAnim.ethanolCoat = 0;
+      state.toolAnim.ethanolFlash = 0;
+      updateChecklistAndGuidance();
+
+      const stages = spreadAfter
+        ? [
+            { phase: "to_flame", dur: 450, label: "Moving inoculating loop into roaring blue Bunsen flame..." },
+            { phase: "heating", dur: 1150, label: "Sterilising Loop: Heating nichrome wire to glowing cherry-red in blue flame..." },
+            { phase: "cooling", dur: 650, label: "Cooling sterilised loop near sterile updraft (so bacteria are not killed)..." },
+            { phase: "to_dish", dur: 450, label: "Dipping cooled loop into Micrococcus luteus broth and moving to agar..." },
+            { phase: "spreading", dur: 950, label: "Spreading even bacterial lawn across nutrient agar surface..." }
+          ]
+        : [
+            { phase: "to_flame", dur: 420, label: "Moving inoculating loop into roaring blue Bunsen flame..." },
+            { phase: "heating", dur: 1100, label: "Sterilising Loop: Heating nichrome wire until glowing orange-red..." },
+            { phase: "cooling", dur: 700, label: "Cooling red-hot inoculating loop safely in the sterile updraft..." }
+          ];
+
+      let stageIdx = 0;
+      let stageStart = performance.now();
+
+      function tickLoop(now) {
+        const cur = stages[stageIdx];
+        const p = Math.min(1, (now - stageStart) / cur.dur);
+        state.toolAnim.phase = cur.phase;
+        state.toolAnim.progress = p;
+        state.toolAnim.statusLabel = cur.label;
+
+        if (cur.phase === "heating") {
+          state.toolAnim.heatGlow = Math.min(1, p * 1.35);
+        } else if (cur.phase === "cooling") {
+          state.toolAnim.heatGlow = Math.max(0, 1 - p);
+        } else if (cur.phase === "spreading") {
+          state.toolAnim.heatGlow = 0;
+          state.spreaderAnim = p;
+        } else {
+          state.toolAnim.heatGlow = 0;
+        }
+
+        if (p < 1) {
+          requestAnimationFrame(tickLoop);
+        } else {
+          stageIdx++;
+          if (stageIdx < stages.length) {
+            stageStart = performance.now();
+            updateChecklistAndGuidance();
+            requestAnimationFrame(tickLoop);
+          } else {
+            state.toolAnim.active = false;
+            state.toolAnim.phase = "";
+            state.toolAnim.progress = 0;
+            state.toolAnim.heatGlow = 0;
+            state.toolAnim.statusLabel = "";
+            state.spreaderAnim = 0;
+            state.loopSterilised = true;
+            if (spreadAfter) {
+              state.lawnSpread = true;
+            }
+            updateChecklistAndGuidance();
+          }
+        }
+      }
+      updateChecklistAndGuidance();
+      requestAnimationFrame(tickLoop);
+    }
+
+    function runForcepsDisinfection(discIdToPlace) {
+      if (!state.bunsenLit) {
+        state.benchDisinfected = true;
+        state.bunsenLit = true;
+      }
+      if (state.toolAnim.active) return;
+
+      const placeAfter = Boolean(discIdToPlace && state.lawnSpread && !state.placedDiscs[discIdToPlace]);
+      state.toolAnim.active = true;
+      state.toolAnim.mode = placeAfter ? "forceps_step3" : "forceps_only";
+      state.toolAnim.targetDiscId = placeAfter ? discIdToPlace : null;
+      state.toolAnim.heatGlow = 0;
+      state.toolAnim.ethanolCoat = 0;
+      state.toolAnim.ethanolFlash = 0;
+      state.toolAnim.rippleT = 0;
+      updateChecklistAndGuidance();
+
+      const stages = placeAfter
+        ? [
+            { phase: "to_ethanol", dur: 420, label: "Moving stainless-steel forceps to ethanol beaker..." },
+            { phase: "ethanol_dip", dur: 650, label: "Dipping forceps tips into ethanol beaker..." },
+            { phase: "flame_pass", dur: 780, label: "Sterilising Forceps: Passing ethanol-coated tips through Bunsen flame (blue flash)..." },
+            { phase: "pick_disc", dur: 480, label: `Picking up sterile 6 mm filter paper disc (${TREATMENTS.find(t => t.id === discIdToPlace).shortName})...` },
+            { phase: "place_disc", dur: 520, label: "Placing filter paper disc gently onto inoculated nutrient agar..." }
+          ]
+        : [
+            { phase: "to_ethanol", dur: 420, label: "Moving stainless-steel forceps to ethanol beaker..." },
+            { phase: "ethanol_dip", dur: 680, label: "Dipping forceps tips into ethanol beaker..." },
+            { phase: "flame_pass", dur: 820, label: "Sterilising Forceps: Passing ethanol-coated tips through Bunsen flame (blue ignition flash)..." }
+          ];
+
+      let stageIdx = 0;
+      let stageStart = performance.now();
+
+      function tickForceps(now) {
+        const cur = stages[stageIdx];
+        const p = Math.min(1, (now - stageStart) / cur.dur);
+        state.toolAnim.phase = cur.phase;
+        state.toolAnim.progress = p;
+        state.toolAnim.statusLabel = cur.label;
+
+        if (cur.phase === "ethanol_dip") {
+          state.toolAnim.ethanolCoat = Math.min(1, p * 1.4);
+          state.toolAnim.rippleT = p;
+        } else if (cur.phase === "flame_pass") {
+          state.toolAnim.ethanolCoat = Math.max(0, 1 - p * 1.5);
+          // Blue ethanol flash peaks in the middle of the flame pass
+          state.toolAnim.ethanolFlash = Math.sin(p * Math.PI);
+        } else {
+          state.toolAnim.ethanolFlash = 0;
+        }
+
+        if (p < 1) {
+          requestAnimationFrame(tickForceps);
+        } else {
+          stageIdx++;
+          if (stageIdx < stages.length) {
+            stageStart = performance.now();
+            updateChecklistAndGuidance();
+            requestAnimationFrame(tickForceps);
+          } else {
+            state.toolAnim.active = false;
+            state.toolAnim.phase = "";
+            state.toolAnim.progress = 0;
+            state.toolAnim.ethanolCoat = 0;
+            state.toolAnim.ethanolFlash = 0;
+            state.toolAnim.targetDiscId = null;
+            state.toolAnim.statusLabel = "";
+            state.forcepsSterilised = true;
+            if (placeAfter && discIdToPlace) {
+              finalizeDiscPlacement(discIdToPlace);
+            }
+            updateChecklistAndGuidance();
+          }
+        }
+      }
+      updateChecklistAndGuidance();
+      requestAnimationFrame(tickForceps);
+    }
+
+    function finalizeDiscPlacement(discId) {
+      if (!state.lawnSpread || state.placedDiscs[discId]) return;
+      state.placedDiscs[discId] = true;
+      state.discDropAnim = { id: discId, t: 0.01 };
+      const start = performance.now();
+      function animateDrop(now) {
+        const p = Math.min(1, (now - start) / 420);
+        state.discDropAnim = { id: discId, t: p };
+        if (p < 1) {
+          requestAnimationFrame(animateDrop);
+        } else {
+          state.discDropAnim = { id: null, t: 0 };
+        }
+      }
+      requestAnimationFrame(animateDrop);
+
+      const nextUnplaced = TREATMENTS.find(t => !state.placedDiscs[t.id]);
+      if (nextUnplaced) {
+        state.selectedDisc = nextUnplaced.id;
+      }
+    }
+
+    btnStep2.addEventListener("click", () => {
+      if (!state.bunsenLit || state.lawnSpread || state.toolAnim.active) return;
+      runLoopDisinfection(true);
+    });
+
+    function placeDisc(discId) {
+      if (!state.lawnSpread || state.placedDiscs[discId] || state.toolAnim.active) return;
+      runForcepsDisinfection(discId);
+    }
+
+    btnStep3.addEventListener("click", () => {
+      placeDisc(state.selectedDisc);
+    });
+
+    btnSteriliseTools.addEventListener("click", () => {
+      if (!state.bunsenLit || state.toolAnim.active) return;
+      // Run loop flame sterilisation first, followed immediately by forceps ethanol + flame sterilisation
+      state.toolAnim.active = true;
+      state.toolAnim.mode = "both_demo";
+      const fullStages = [
+        { tool: "loop", phase: "to_flame", dur: 400, label: "1/2 Loop: Moving nichrome wire loop into roaring blue Bunsen flame..." },
+        { tool: "loop", phase: "heating", dur: 1050, label: "1/2 Loop: Heating wire loop until glowing cherry-orange/red..." },
+        { tool: "loop", phase: "cooling", dur: 600, label: "1/2 Loop: Cooling sterilised wire loop in sterile updraft..." },
+        { tool: "forceps", phase: "to_ethanol", dur: 400, label: "2/2 Forceps: Moving stainless-steel forceps to ethanol beaker..." },
+        { tool: "forceps", phase: "ethanol_dip", dur: 600, label: "2/2 Forceps: Dipping tips in ethanol beaker..." },
+        { tool: "forceps", phase: "flame_pass", dur: 800, label: "2/2 Forceps: Passing ethanol-dipped tips through Bunsen flame (blue flash)..." }
+      ];
+      let idx = 0;
+      let stStart = performance.now();
+      function tickBoth(now) {
+        const cur = fullStages[idx];
+        const p = Math.min(1, (now - stStart) / cur.dur);
+        state.toolAnim.mode = cur.tool === "loop" ? "loop_only" : "forceps_only";
+        state.toolAnim.phase = cur.phase;
+        state.toolAnim.progress = p;
+        state.toolAnim.statusLabel = cur.label;
+        state.toolAnim.heatGlow = cur.phase === "heating" ? Math.min(1, p * 1.35) : (cur.phase === "cooling" ? Math.max(0, 1 - p) : 0);
+        state.toolAnim.ethanolCoat = cur.phase === "ethanol_dip" ? Math.min(1, p * 1.4) : (cur.phase === "flame_pass" ? Math.max(0, 1 - p * 1.5) : 0);
+        state.toolAnim.rippleT = cur.phase === "ethanol_dip" ? p : 0;
+        state.toolAnim.ethanolFlash = cur.phase === "flame_pass" ? Math.sin(p * Math.PI) : 0;
+
+        if (p < 1) {
+          requestAnimationFrame(tickBoth);
+        } else {
+          idx++;
+          if (idx < fullStages.length) {
+            stStart = performance.now();
+            updateChecklistAndGuidance();
+            requestAnimationFrame(tickBoth);
+          } else {
+            state.toolAnim.active = false;
+            state.toolAnim.phase = "";
+            state.toolAnim.progress = 0;
+            state.toolAnim.heatGlow = 0;
+            state.toolAnim.ethanolCoat = 0;
+            state.toolAnim.ethanolFlash = 0;
+            state.toolAnim.statusLabel = "";
+            state.loopSterilised = true;
+            state.forcepsSterilised = true;
+            updateChecklistAndGuidance();
+          }
+        }
+      }
+      updateChecklistAndGuidance();
+      requestAnimationFrame(tickBoth);
+    });
+
+    discChips.forEach(chip => {
+      chip.addEventListener("click", () => {
+        state.selectedDisc = chip.dataset.disc;
+        updateChecklistAndGuidance();
+      });
+    });
+
+    btnStep4.addEventListener("click", () => {
+      if (!allDiscsPlaced() || state.tapedAndIncubated || state.toolAnim.active) return;
+      state.tapedAndIncubated = true;
+      state.incubatingAnim = true;
+      state.dishFlipPhase = "taping";
+      state.dishFlipAngle = 0;
+      updateChecklistAndGuidance();
+
+      const totalDur = 3400; // ms: 0-450ms tape, 450-1150ms flip upside down, 1150-2700ms incubate inverted, 2700-3400ms flip back upright to measure
+      const start = performance.now();
+      function animateIncubation(now) {
+        const elapsed = now - start;
+        if (elapsed < 450) {
+          state.dishFlipPhase = "taping";
+          state.dishFlipAngle = 0;
+          state.incubationProgress = 0;
+        } else if (elapsed < 1150) {
+          state.dishFlipPhase = "flipping_down";
+          const fp = (elapsed - 450) / 700;
+          // Smooth easeInOutSine from 0 to PI
+          state.dishFlipAngle = Math.PI * (0.5 - 0.5 * Math.cos(fp * Math.PI));
+          state.incubationProgress = 0.05 * fp;
+        } else if (elapsed < 2700) {
+          state.dishFlipPhase = "inverted_incubating";
+          state.dishFlipAngle = Math.PI;
+          const ip = (elapsed - 1150) / 1550;
+          state.incubationProgress = 0.05 + 0.90 * ip;
+        } else if (elapsed < totalDur) {
+          state.dishFlipPhase = "flipping_up";
+          const up = (elapsed - 2700) / 700;
+          state.dishFlipAngle = Math.PI * (0.5 + 0.5 * Math.cos(up * Math.PI));
+          state.incubationProgress = 0.95 + 0.05 * up;
+        } else {
+          state.dishFlipPhase = "";
+          state.dishFlipAngle = 0;
+          state.incubationProgress = 1;
+          state.incubatingAnim = false;
+          state.selectedDisc = "control";
+          updateChecklistAndGuidance();
+          return;
+        }
+        requestAnimationFrame(animateIncubation);
+      }
+      requestAnimationFrame(animateIncubation);
+    });
+
+    btnLogDisc.addEventListener("click", () => {
+      if (state.incubationProgress < 1) return;
+      const tObj = TREATMENTS.find(t => t.id === state.selectedDisc);
+      const row = state.rows.find(r => r.id === state.selectedDisc);
+      const { d1, d2 } = getSimulatedDiameters(tObj);
+
+      if (row.t1 === "") {
+        row.t1 = d1.toFixed(1);
+      } else if (row.t2 === "") {
+        row.t2 = d2.toFixed(1);
+      } else {
+        // Re-log updated Trial 1 & Trial 2 if clicked again
+        row.t1 = d1.toFixed(1);
+        row.t2 = d2.toFixed(1);
+      }
+
+      // If both trials for current disc are logged, advance selection to next disc missing trials
+      if (row.t1 !== "" && row.t2 !== "") {
+        const nextRow = state.rows.find(r => r.t1 === "" || r.t2 === "");
+        if (nextRow) {
+          state.selectedDisc = nextRow.id;
+        }
+      }
+
+      renderResultsTable();
+      renderGraph();
+      updateChecklistAndGuidance();
+    });
+
+    btnQuickRun.addEventListener("click", () => {
+      state.benchDisinfected = true;
+      state.bunsenLit = true;
+      state.lawnSpread = true;
+      state.placedDiscs = { control: true, antiA: true, antiB: true, antiC: true };
+      state.tapedAndIncubated = true;
+      state.incubatingAnim = false;
+      state.incubationProgress = 1;
+
+      TREATMENTS.forEach((t, idx) => {
+        const { d1, d2 } = getSimulatedDiameters(t);
+        state.rows[idx].t1 = d1.toFixed(1);
+        state.rows[idx].t2 = d2.toFixed(1);
+        // Leave Mean, Radius, and Area blank so students still calculate them!
+        state.rows[idx].mean = "";
+        state.rows[idx].radius = "";
+        state.rows[idx].area = "";
+        state.rows[idx].statusMean = "";
+        state.rows[idx].statusRadius = "";
+        state.rows[idx].statusArea = "";
+      });
+      state.answersVerified = false;
+      tableFeedback.innerHTML = "<span>⚡ Quick-Run complete! Trial 1 &amp; Trial 2 diameters are logged. Calculate <strong>Mean Diameter</strong>, <strong>Radius</strong>, and <strong>Cross-Sectional Area</strong>, then click <strong>✓ Check Answers</strong>.</span>";
+      renderResultsTable();
+      renderGraph();
+      updateChecklistAndGuidance();
+    });
+
+    btnResetLab.addEventListener("click", () => {
+      state.benchDisinfected = false;
+      state.bunsenLit = false;
+      state.lawnSpread = false;
+      state.placedDiscs = { control: false, antiA: false, antiB: false, antiC: false };
+      state.selectedDisc = "control";
+      state.tapedAndIncubated = false;
+      state.incubatingAnim = false;
+      state.incubationProgress = 0;
+      state.dishFlipAngle = 0;
+      state.dishFlipPhase = "";
+      state.spreaderAnim = 0;
+      state.loopSterilised = false;
+      state.forcepsSterilised = false;
+      state.toolAnim = {
+        active: false,
+        mode: null,
+        phase: "",
+        progress: 0,
+        heatGlow: 0,
+        ethanolCoat: 0,
+        ethanolFlash: 0,
+        rippleT: 0,
+        targetDiscId: null,
+        statusLabel: ""
+      };
+      state.hoverTool = null;
+      state.ruler.initialized = false;
+      state.ruler.angle = 0;
+      rulerReadout.textContent = "Ruler Angle: 0°";
+
+      state.rows.forEach(r => {
+        r.t1 = "";
+        r.t2 = "";
+        r.anomaly = false;
+        r.mean = "";
+        r.radius = "";
+        r.area = "";
+        r.statusMean = "";
+        r.statusRadius = "";
+        r.statusArea = "";
+      });
+      state.answersVerified = false;
+      selMostEffective.value = "";
+      conclusionFeedback.textContent = "";
+      tableFeedback.innerHTML = "<span>💡 Tip: Note that a <strong>6 mm</strong> filter paper disc with no clear zone around it has a measured diameter of <strong>6.0 mm</strong> (Area = &pi; &times; 3<sup>2</sup> &approx; <strong>28.3 mm<sup>2</sup></strong>).</span>";
+      renderResultsTable();
+      renderGraph();
+      updateChecklistAndGuidance();
+    });
+
+    chkGuides.addEventListener("change", () => {
+      state.showGuides = chkGuides.checked;
+    });
+
+    chkVariation.addEventListener("change", () => {
+      state.realisticVariation = chkVariation.checked;
+    });
+
+    /* =========================================================
+       5. EDITABLE RESULTS TABLE & SELF-CHECK MATHS
+       ========================================================= */
+    function renderResultsTable() {
+      resultsTableBody.innerHTML = "";
+      state.rows.forEach((row, idx) => {
+        const tr = document.createElement("tr");
+        if (row.anomaly) tr.classList.add("anomaly-row");
+
+        tr.innerHTML = `
+          <td>
+            <span class="dot-swatch" style="background:${row.color}; margin-right:6px;"></span>${row.name}
+          </td>
+          <td>
+            <input type="number" step="0.1" min="0" max="60" class="num-input" data-idx="${idx}" data-field="t1" value="${row.t1}" placeholder="—">
+          </td>
+          <td>
+            <input type="number" step="0.1" min="0" max="60" class="num-input" data-idx="${idx}" data-field="t2" value="${row.t2}" placeholder="—">
+          </td>
+          <td>
+            <input type="checkbox" data-idx="${idx}" data-field="anomaly" ${row.anomaly ? "checked" : ""} aria-label="Flag ${row.name} as anomaly">
+          </td>
+          <td>
+            <input type="number" step="0.1" min="0" max="60" class="num-input calc-field ${row.statusMean}" data-idx="${idx}" data-field="mean" value="${row.mean}" placeholder="Calc">
+          </td>
+          <td>
+            <input type="number" step="0.05" min="0" max="30" class="num-input calc-field ${row.statusRadius}" data-idx="${idx}" data-field="radius" value="${row.radius}" placeholder="Calc">
+          </td>
+          <td>
+            <input type="number" step="0.1" min="0" max="3000" class="num-input calc-field ${row.statusArea}" data-idx="${idx}" data-field="area" value="${row.area}" placeholder="Calc">
+          </td>
+        `;
+        resultsTableBody.appendChild(tr);
+      });
+
+      // Attach listeners
+      resultsTableBody.querySelectorAll("input").forEach(inp => {
+        inp.addEventListener("input", e => {
+          const idx = Number(e.target.dataset.idx);
+          const field = e.target.dataset.field;
+          if (field === "anomaly") {
+            state.rows[idx].anomaly = e.target.checked;
+            renderResultsTable();
+          } else {
+            state.rows[idx][field] = e.target.value;
+            // Clear validation color on edit
+            if (field === "mean") state.rows[idx].statusMean = "";
+            if (field === "radius") state.rows[idx].statusRadius = "";
+            if (field === "area") state.rows[idx].statusArea = "";
+            e.target.classList.remove("valid-ans", "invalid-ans");
+          }
+          renderGraph();
+          updateChecklistAndGuidance();
+        });
+      });
+    }
+
+    btnAutoFill.addEventListener("click", () => {
+      let filled = 0;
+      state.rows.forEach(r => {
+        const v1 = parseFloat(r.t1);
+        const v2 = parseFloat(r.t2);
+        if (!isNaN(v1) && !isNaN(v2)) {
+          const m = (v1 + v2) / 2;
+          const rad = m / 2;
+          const ar = Math.PI * rad * rad;
+          r.mean = m.toFixed(1);
+          r.radius = rad.toFixed(2).replace(/\.00$/, ".0");
+          r.area = ar.toFixed(1);
+          r.statusMean = "";
+          r.statusRadius = "";
+          r.statusArea = "";
+          filled++;
+        }
+      });
+      if (filled === 0) {
+        tableFeedback.innerHTML = "<span style='color:#b45309; font-weight:700;'>⚠️ Log or enter Trial 1 and Trial 2 diameters first before auto-filling derived values.</span>";
+      } else {
+        tableFeedback.innerHTML = "<span>ℹ️ Derived values populated. Click <strong>✓ Check Answers</strong> to verify!</span>";
+      }
+      renderResultsTable();
+      renderGraph();
+    });
+
+    btnCheckAnswers.addEventListener("click", () => {
+      let totalChecks = 0;
+      let correctChecks = 0;
+      let hints = [];
+
+      state.rows.forEach(r => {
+        if (r.anomaly) return;
+        const v1 = parseFloat(r.t1);
+        const v2 = parseFloat(r.t2);
+        if (isNaN(v1) || isNaN(v2)) return;
+
+        const expectedMean = (v1 + v2) / 2;
+        const expectedRadius = expectedMean / 2;
+        const expectedAreaPi = Math.PI * expectedRadius * expectedRadius;
+        const expectedArea314 = 3.14 * expectedRadius * expectedRadius;
+
+        // Check Mean
+        totalChecks++;
+        const userMean = parseFloat(r.mean);
+        if (!isNaN(userMean) && Math.abs(userMean - expectedMean) <= 0.15) {
+          r.statusMean = "valid-ans";
+          correctChecks++;
+        } else {
+          r.statusMean = "invalid-ans";
+          if (hints.length < 2) hints.push(`${r.shortName}: Mean = (${v1} + ${v2}) ÷ 2 = ${expectedMean.toFixed(1)} mm`);
+        }
+
+        // Check Radius
+        totalChecks++;
+        const userRadius = parseFloat(r.radius);
+        if (!isNaN(userRadius) && Math.abs(userRadius - expectedRadius) <= 0.15) {
+          r.statusRadius = "valid-ans";
+          correctChecks++;
+        } else {
+          r.statusRadius = "invalid-ans";
+          if (hints.length < 2) hints.push(`${r.shortName}: Radius = Mean diameter ÷ 2 = ${expectedRadius.toFixed(1)} mm`);
+        }
+
+        // Check Cross-Sectional Area (accept both Math.PI and 3.14 within ±0.8 mm²)
+        totalChecks++;
+        const userArea = parseFloat(r.area);
+        const closeToPi = !isNaN(userArea) && Math.abs(userArea - expectedAreaPi) <= 0.85;
+        const closeTo314 = !isNaN(userArea) && Math.abs(userArea - expectedArea314) <= 0.85;
+        if (closeToPi || closeTo314) {
+          r.statusArea = "valid-ans";
+          correctChecks++;
+        } else {
+          r.statusArea = "invalid-ans";
+          // Check common GCSE error: using diameter instead of radius in pi*r^2
+          if (!isNaN(userArea) && Math.abs(userArea - Math.PI * expectedMean * expectedMean) <= 3.0) {
+            if (hints.length < 2) hints.push(`${r.shortName}: Remember to use Radius (${expectedRadius.toFixed(1)} mm), not Diameter, in π × Radius²!`);
+          } else if (hints.length < 2) {
+            hints.push(`${r.shortName}: Area = π × (${expectedRadius.toFixed(1)})² ≈ ${expectedAreaPi.toFixed(1)} mm²`);
+          }
+        }
+      });
+
+      renderResultsTable();
+      renderGraph();
+
+      if (totalChecks === 0) {
+        tableFeedback.innerHTML = "<span style='color:#b45309; font-weight:700;'>⚠️ Please log or type Trial 1 and Trial 2 measurements before checking answers.</span>";
+        return;
+      }
+
+      if (correctChecks === totalChecks) {
+        state.answersVerified = true;
+        tableFeedback.innerHTML = `<span style="color:#15803d; font-weight:800;">🎉 Perfect! ${correctChecks} / ${totalChecks} derived calculations are accurate.</span>`;
+      } else {
+        state.answersVerified = false;
+        const hintText = hints.length ? ` • Hint: ${hints.join(" | ")}` : "";
+        tableFeedback.innerHTML = `<span style="color:#b91c1c; font-weight:800;">Score: ${correctChecks} / ${totalChecks} correct.</span><span>Check red boxes${hintText}</span>`;
+      }
+      updateChecklistAndGuidance();
+    });
+
+    /* =========================================================
+       6. LIVE LINKED AQA BAR CHART
+       ========================================================= */
+    function renderGraph() {
+      const rect = graphCanvas.getBoundingClientRect();
+      const dpr = window.devicePixelRatio || 1;
+      const w = Math.max(300, Math.floor(rect.width));
+      const h = Math.max(250, Math.floor(rect.height));
+
+      if (graphCanvas.width !== w * dpr || graphCanvas.height !== h * dpr) {
+        graphCanvas.width = w * dpr;
+        graphCanvas.height = h * dpr;
+      }
+
+      graphCtx.save();
+      graphCtx.scale(dpr, dpr);
+      graphCtx.clearRect(0, 0, w, h);
+
+      // Determine whether any Cross-Sectional Area values exist; otherwise show Mean Diameter if available
+      const hasAnyArea = state.rows.some(r => !r.anomaly && r.area !== "" && !isNaN(parseFloat(r.area)));
+      const hasAnyMean = state.rows.some(r => !r.anomaly && r.mean !== "" && !isNaN(parseFloat(r.mean)));
+
+      const mode = hasAnyArea ? "area" : (hasAnyMean ? "mean" : "area");
+      const yAxisLabel = mode === "area" ? "Cross-Sectional Area of Clear Zone (mm²)" : "Mean Diameter of Clear Zone (mm)";
+
+      if (mode === "area") {
+        chartTitle.textContent = "📈 Live Linked AQA Bar Chart: Cross-Sectional Area (mm²)";
+        chartSubtitle.textContent = "Plots Cross-Sectional Area (mm²) as you enter values in the Results Table.";
+      } else {
+        chartTitle.textContent = "📈 Live Linked AQA Bar Chart: Mean Diameter (mm)";
+        chartSubtitle.textContent = "Showing Mean Diameter (mm) — enter Cross-Sectional Area (mm²) to plot areas.";
+      }
+
+      const values = state.rows.map(r => {
+        if (r.anomaly) return null;
+        const raw = mode === "area" ? parseFloat(r.area) : parseFloat(r.mean);
+        return isNaN(raw) ? null : Math.max(0, raw);
+      });
+
+      const maxValRaw = Math.max(mode === "area" ? 450 : 28, ...values.filter(v => v !== null));
+      const stepSize = mode === "area" ? 100 : 5;
+      const yMax = Math.ceil(maxValRaw / stepSize) * stepSize;
+
+      const padLeft = 64;
+      const padRight = 22;
+      const padTop = 24;
+      const padBottom = 52;
+      const plotW = w - padLeft - padRight;
+      const plotH = h - padTop - padBottom;
+
+      // Gridlines & Y-axis ticks
+      graphCtx.strokeStyle = "#e2e8f0";
+      graphCtx.lineWidth = 1;
+      graphCtx.font = "600 11px system-ui, sans-serif";
+      graphCtx.fillStyle = "#475569";
+      graphCtx.textAlign = "right";
+      graphCtx.textBaseline = "middle";
+
+      for (let val = 0; val <= yMax; val += stepSize) {
+        const y = padTop + plotH - (val / yMax) * plotH;
+        graphCtx.beginPath();
+        graphCtx.moveTo(padLeft, y);
+        graphCtx.lineTo(padLeft + plotW, y);
+        graphCtx.stroke();
+        graphCtx.fillText(val.toString(), padLeft - 8, y);
+      }
+
+      // Axes lines
+      graphCtx.strokeStyle = "#334155";
+      graphCtx.lineWidth = 1.8;
+      graphCtx.beginPath();
+      graphCtx.moveTo(padLeft, padTop);
+      graphCtx.lineTo(padLeft, padTop + plotH);
+      graphCtx.lineTo(padLeft + plotW, padTop + plotH);
+      graphCtx.stroke();
+
+      // Rotated Y-Axis Title
+      graphCtx.save();
+      graphCtx.translate(18, padTop + plotH / 2);
+      graphCtx.rotate(-Math.PI / 2);
+      graphCtx.textAlign = "center";
+      graphCtx.font = "700 11.5px system-ui, sans-serif";
+      graphCtx.fillStyle = "#0f172a";
+      graphCtx.fillText(yAxisLabel, 0, 0);
+      graphCtx.restore();
+
+      // Bars
+      const slotW = plotW / state.rows.length;
+      const barW = Math.min(58, slotW * 0.56);
+
+      state.rows.forEach((r, idx) => {
+        const cx = padLeft + slotW * idx + slotW / 2;
+        const val = values[idx];
+
+        // X-axis label
+        graphCtx.textAlign = "center";
+        graphCtx.textBaseline = "top";
+        graphCtx.font = "700 11px system-ui, sans-serif";
+        graphCtx.fillStyle = "#1e293b";
+        graphCtx.fillText(r.shortName, cx, padTop + plotH + 10);
+
+        if (r.anomaly) {
+          graphCtx.font = "600 10px system-ui, sans-serif";
+          graphCtx.fillStyle = "#c2410c";
+          graphCtx.fillText("(Anomaly)", cx, padTop + plotH + 25);
+          return;
+        }
+
+        if (val !== null) {
+          const barH = (val / yMax) * plotH;
+          const bx = cx - barW / 2;
+          const by = padTop + plotH - barH;
+
+          graphCtx.fillStyle = r.color;
+          graphCtx.beginPath();
+          graphCtx.roundRect(bx, by, barW, barH, [5, 5, 0, 0]);
+          graphCtx.fill();
+
+          graphCtx.strokeStyle = "#0f172a";
+          graphCtx.lineWidth = 1;
+          graphCtx.stroke();
+
+          // Value label above bar
+          graphCtx.textBaseline = "bottom";
+          graphCtx.font = "800 11px system-ui, sans-serif";
+          graphCtx.fillStyle = "#0f172a";
+          const isVerified = mode === "area" ? r.statusArea === "valid-ans" : r.statusMean === "valid-ans";
+          graphCtx.fillText(`${val.toFixed(1)}${isVerified ? " ✓" : ""}`, cx, by - 4);
+        } else {
+          // Placeholder prompt
+          graphCtx.textBaseline = "bottom";
+          graphCtx.font = "600 10px system-ui, sans-serif";
+          graphCtx.fillStyle = "#94a3b8";
+          graphCtx.fillText("No data", cx, padTop + plotH - 6);
+        }
+      });
+
+      graphCtx.restore();
+    }
+
+    btnCheckConclusion.addEventListener("click", () => {
+      const choice = selMostEffective.value;
+      if (!choice) {
+        conclusionFeedback.style.color = "#b45309";
+        conclusionFeedback.textContent = "Please choose an option first.";
+        return;
+      }
+      if (choice === "antiB") {
+        conclusionFeedback.style.color = "#15803d";
+        conclusionFeedback.textContent = "✓ Correct! Antiseptic B (Chloroxylenol) produced the largest clear zone of inhibition.";
+      } else {
+        conclusionFeedback.style.color = "#b91c1c";
+        conclusionFeedback.textContent = "✗ Look for the bar with the largest cross-sectional area of clear zone.";
+      }
+    });
+
+    /* =========================================================
+       7. INTERACTIVE VIRTUAL MICROBIOLOGY BENCH CANVAS
+       ========================================================= */
+    function getDishGeometry(w, h) {
+      const dishCx = w * 0.62;
+      const dishCy = h * 0.50;
+      const dishR = Math.min(w * 0.27, h * 0.40, 162);
+      // 1 mm on agar corresponds to pxPerMm pixels
+      const pxPerMm = (dishR * 2) / 86; // Standard 86 mm Petri dish
+      return { dishCx, dishCy, dishR, pxPerMm };
+    }
+
+    function getBenchToolGeometry(w, h) {
+      const bunX = w * 0.12;
+      const bunBaseY = h * 0.85;
+      const flameTipX = bunX;
+      const flameTipY = bunBaseY - 122;
+
+      const ethX = w * 0.27;
+      const ethBaseY = h * 0.85;
+
+      const loopRestX = w * 0.13;
+      const loopRestY = h * 0.24;
+
+      const forcepsRestX = w * 0.28;
+      const forcepsRestY = h * 0.24;
+
+      const discTrayX = w * 0.36;
+      const discTrayY = h * 0.52;
+
+      return {
+        bunX, bunBaseY, flameTipX, flameTipY,
+        ethX, ethBaseY,
+        loopRestX, loopRestY,
+        forcepsRestX, forcepsRestY,
+        discTrayX, discTrayY
+      };
+    }
+
+    function lerp(a, b, t) {
+      return a + (b - a) * t;
+    }
+
+    function getQuadrantCenters(dishCx, dishCy, dishR) {
+      const offset = dishR * 0.44;
+      return {
+        control: { x: dishCx - offset, y: dishCy - offset, label: "Control" },
+        antiA:   { x: dishCx + offset, y: dishCy - offset, label: "A" },
+        antiB:   { x: dishCx - offset, y: dishCy + offset, label: "B" },
+        antiC:   { x: dishCx + offset, y: dishCy + offset, label: "C" }
+      };
+    }
+
+    function renderLab(timeMs) {
+      const rect = labCanvas.getBoundingClientRect();
+      const dpr = window.devicePixelRatio || 1;
+      const w = Math.max(320, Math.floor(rect.width));
+      const h = Math.max(340, Math.floor(rect.height));
+
+      if (labCanvas.width !== w * dpr || labCanvas.height !== h * dpr) {
+        labCanvas.width = w * dpr;
+        labCanvas.height = h * dpr;
+      }
+
+      labCtx.save();
+      labCtx.scale(dpr, dpr);
+
+      // 1. Laboratory Bench Surface
+      labCtx.fillStyle = state.benchDisinfected ? "#dbeafe" : "#cbd5e1";
+      labCtx.fillRect(0, 0, w, h);
+
+      // Subtle bench grid texture
+      labCtx.strokeStyle = state.benchDisinfected ? "rgba(59, 130, 246, 0.14)" : "rgba(71, 85, 105, 0.12)";
+      labCtx.lineWidth = 1;
+      for (let gx = 0; gx < w; gx += 32) {
+        labCtx.beginPath();
+        labCtx.moveTo(gx, 0);
+        labCtx.lineTo(gx, h);
+        labCtx.stroke();
+      }
+      for (let gy = 0; gy < h; gy += 32) {
+        labCtx.beginPath();
+        labCtx.moveTo(0, gy);
+        labCtx.lineTo(w, gy);
+        labCtx.stroke();
+      }
+
+      // Bench status badge top-left
+      labCtx.fillStyle = state.benchDisinfected ? "#1d4ed8" : "#475569";
+      labCtx.beginPath();
+      labCtx.roundRect(14, 14, 224, 28, 8);
+      labCtx.fill();
+      labCtx.fillStyle = "#ffffff";
+      labCtx.font = "700 11.5px system-ui, sans-serif";
+      labCtx.textAlign = "left";
+      labCtx.textBaseline = "middle";
+      labCtx.fillText(state.benchDisinfected ? "✓ Bench Disinfected (Sterile Zone)" : "Bench Surface: Not Yet Disinfected", 24, 28);
+
+      // 2. Bunsen Burner, Ethanol Beaker & Disc Tray on Left Side
+      const tools = getBenchToolGeometry(w, h);
+      const { bunX, bunBaseY, flameTipX, flameTipY, ethX, ethBaseY, loopRestX, loopRestY, forcepsRestX, forcepsRestY, discTrayX, discTrayY } = tools;
+
+      // Hover highlight ring for Bunsen burner
+      if (state.hoverTool === "bunsen") {
+        labCtx.strokeStyle = "#0284c7";
+        labCtx.lineWidth = 2;
+        labCtx.setLineDash([4, 3]);
+        labCtx.strokeRect(bunX - 42, bunBaseY - 182, 84, 208);
+        labCtx.setLineDash([]);
+      }
+
+      // Bunsen Base
+      labCtx.fillStyle = "#334155";
+      labCtx.beginPath();
+      labCtx.ellipse(bunX, bunBaseY, 34, 10, 0, 0, Math.PI * 2);
+      labCtx.fill();
+      // Chimney
+      labCtx.fillStyle = "#64748b";
+      labCtx.fillRect(bunX - 8, bunBaseY - 95, 16, 92);
+      // Collar
+      labCtx.fillStyle = "#1e293b";
+      labCtx.fillRect(bunX - 10, bunBaseY - 30, 20, 14);
+
+      if (state.bunsenLit) {
+        const flicker = Math.sin(timeMs * 0.015) * 3;
+        // Outer blue flame
+        labCtx.fillStyle = "rgba(56, 189, 248, 0.55)";
+        labCtx.beginPath();
+        labCtx.moveTo(bunX - 9, bunBaseY - 95);
+        labCtx.quadraticCurveTo(bunX - 14, bunBaseY - 145, bunX, bunBaseY - 178 + flicker);
+        labCtx.quadraticCurveTo(bunX + 14, bunBaseY - 145, bunX + 9, bunBaseY - 95);
+        labCtx.closePath();
+        labCtx.fill();
+
+        // Inner roaring cone
+        labCtx.fillStyle = "rgba(14, 165, 233, 0.88)";
+        labCtx.beginPath();
+        labCtx.moveTo(bunX - 5, bunBaseY - 95);
+        labCtx.quadraticCurveTo(bunX - 7, bunBaseY - 122, bunX, bunBaseY - 138 - flicker * 0.6);
+        labCtx.quadraticCurveTo(bunX + 7, bunBaseY - 122, bunX + 5, bunBaseY - 95);
+        labCtx.closePath();
+        labCtx.fill();
+
+        // Convection updraft arrows
+        labCtx.strokeStyle = "rgba(2, 132, 199, 0.45)";
+        labCtx.lineWidth = 2;
+        for (let i = -1; i <= 1; i += 2) {
+          const ax = bunX + i * 24;
+          const shift = (timeMs * 0.04) % 30;
+          labCtx.beginPath();
+          labCtx.moveTo(ax, bunBaseY - 120 - shift);
+          labCtx.lineTo(ax, bunBaseY - 155 - shift);
+          labCtx.stroke();
+        }
+        labCtx.fillStyle = "#0369a1";
+        labCtx.font = "700 10.5px system-ui, sans-serif";
+        labCtx.textAlign = "center";
+        labCtx.fillText("Sterile Updraft", bunX, bunBaseY + 20);
+      } else {
+        labCtx.fillStyle = "#475569";
+        labCtx.font = "600 10.5px system-ui, sans-serif";
+        labCtx.textAlign = "center";
+        labCtx.fillText("Bunsen (Click)", bunX, bunBaseY + 20);
+      }
+
+      // 2B. Glass Beaker of Ethanol (for Forceps Sterilisation)
+      const beakerW = 46;
+      const beakerH = 58;
+      const bx = ethX - beakerW / 2;
+      const by = ethBaseY - beakerH;
+
+      if (state.hoverTool === "ethanol") {
+        labCtx.strokeStyle = "#0284c7";
+        labCtx.lineWidth = 2;
+        labCtx.setLineDash([4, 3]);
+        labCtx.strokeRect(bx - 6, by - 6, beakerW + 12, beakerH + 30);
+        labCtx.setLineDash([]);
+      }
+
+      // Beaker shadow
+      labCtx.fillStyle = "rgba(15, 23, 42, 0.12)";
+      labCtx.beginPath();
+      labCtx.ellipse(ethX, ethBaseY + 2, 26, 6, 0, 0, Math.PI * 2);
+      labCtx.fill();
+
+      // Ethanol liquid inside beaker
+      const liquidH = 38;
+      const liqTopY = ethBaseY - liquidH;
+      labCtx.fillStyle = "rgba(186, 230, 253, 0.72)";
+      labCtx.fillRect(bx + 2, liqTopY, beakerW - 4, liquidH - 2);
+
+      // Liquid meniscus & dip ripples
+      labCtx.strokeStyle = "#0284c7";
+      labCtx.lineWidth = 1.4;
+      labCtx.beginPath();
+      labCtx.ellipse(ethX, liqTopY, beakerW / 2 - 2, 4, 0, 0, Math.PI * 2);
+      labCtx.stroke();
+
+      if (state.toolAnim.active && state.toolAnim.phase === "ethanol_dip") {
+        const ripR = 4 + state.toolAnim.rippleT * 16;
+        labCtx.strokeStyle = `rgba(2, 132, 199, ${1 - state.toolAnim.rippleT})`;
+        labCtx.lineWidth = 1.5;
+        labCtx.beginPath();
+        labCtx.ellipse(ethX, liqTopY, ripR, ripR * 0.35, 0, 0, Math.PI * 2);
+        labCtx.stroke();
+      }
+
+      // Beaker glass walls & lip
+      labCtx.strokeStyle = "#475569";
+      labCtx.lineWidth = 2;
+      labCtx.beginPath();
+      labCtx.moveTo(bx - 2, by);
+      labCtx.lineTo(bx, by + 4);
+      labCtx.lineTo(bx, ethBaseY - 3);
+      labCtx.quadraticCurveTo(bx, ethBaseY, bx + 4, ethBaseY);
+      labCtx.lineTo(bx + beakerW - 4, ethBaseY);
+      labCtx.quadraticCurveTo(bx + beakerW, ethBaseY, bx + beakerW, ethBaseY - 3);
+      labCtx.lineTo(bx + beakerW, by + 4);
+      labCtx.lineTo(bx + beakerW + 2, by);
+      labCtx.stroke();
+
+      // Graduation lines on beaker
+      labCtx.strokeStyle = "rgba(71, 85, 105, 0.55)";
+      labCtx.lineWidth = 1;
+      for (let g = 1; g <= 3; g++) {
+        const gy = ethBaseY - g * 13;
+        labCtx.beginPath();
+        labCtx.moveTo(bx + beakerW - 10, gy);
+        labCtx.lineTo(bx + beakerW - 2, gy);
+        labCtx.stroke();
+      }
+
+      labCtx.fillStyle = "#334155";
+      labCtx.font = "700 10px system-ui, sans-serif";
+      labCtx.textAlign = "center";
+      labCtx.textBaseline = "alphabetic";
+      labCtx.fillText("Ethanol", ethX, ethBaseY + 20);
+
+      // 3. Petri Dish with Nutrient Agar (supports 3D perspective vertical flip when inverted for incubation)
+      const { dishCx, dishCy, dishR, pxPerMm } = getDishGeometry(w, h);
+      const qCenters = getQuadrantCenters(dishCx, dishCy, dishR);
+
+      const cosFlip = Math.cos(state.dishFlipAngle);
+      const isBackFace = cosFlip < 0; // true when dish is inverted upside down (agar on top, lid underneath)
+      const scaleY = Math.max(0.14, Math.abs(cosFlip));
+      const liftY = Math.sin(state.dishFlipAngle) * -18; // slight lift during flip motion
+
+      labCtx.save();
+      labCtx.translate(dishCx, dishCy + liftY);
+      labCtx.scale(1, scaleY);
+      labCtx.translate(-dishCx, -dishCy);
+
+      // Dish shadow
+      labCtx.fillStyle = "rgba(15, 23, 42, 0.16)";
+      labCtx.beginPath();
+      labCtx.arc(dishCx + 5, dishCy + 7, dishR + 6, 0, Math.PI * 2);
+      labCtx.fill();
+
+      // Outer glass rim (base slightly thicker rim when viewed inverted from the bottom)
+      labCtx.fillStyle = isBackFace ? "#e2e8f0" : "#f8fafc";
+      labCtx.strokeStyle = isBackFace ? "#64748b" : "#94a3b8";
+      labCtx.lineWidth = isBackFace ? 5.5 : 4;
+      labCtx.beginPath();
+      labCtx.arc(dishCx, dishCy, dishR + 5, 0, Math.PI * 2);
+      labCtx.fill();
+      labCtx.stroke();
+
+      // Nutrient Agar Jelly Base
+      labCtx.fillStyle = "#fef3c7"; // Amber nutrient agar
+      labCtx.beginPath();
+      labCtx.arc(dishCx, dishCy, dishR, 0, Math.PI * 2);
+      labCtx.fill();
+
+      // Bacterial Lawn Growth (cloudy golden-cream Micrococcus luteus lawn after incubation)
+      const lawnAlpha = state.incubationProgress * 0.88;
+      if (lawnAlpha > 0.01) {
+        labCtx.save();
+        labCtx.beginPath();
+        labCtx.arc(dishCx, dishCy, dishR - 1, 0, Math.PI * 2);
+        labCtx.clip();
+
+        labCtx.fillStyle = `rgba(253, 224, 71, ${lawnAlpha * 0.55})`;
+        labCtx.fillRect(dishCx - dishR, dishCy - dishR, dishR * 2, dishR * 2);
+
+        // Subtle speckled bacterial lawn texture
+        labCtx.fillStyle = `rgba(202, 138, 4, ${lawnAlpha * 0.28})`;
+        for (let sx = -dishR; sx < dishR; sx += 9) {
+          for (let sy = -dishR; sy < dishR; sy += 9) {
+            if (sx * sx + sy * sy < (dishR - 4) * (dishR - 4)) {
+              const jitterX = Math.sin(sx * 12.9898 + sy * 78.233) * 3;
+              const jitterY = Math.cos(sx * 45.164 + sy * 94.673) * 3;
+              labCtx.fillRect(dishCx + sx + jitterX, dishCy + sy + jitterY, 2.2, 2.2);
+            }
+          }
+        }
+        labCtx.restore();
+      } else if (state.lawnSpread) {
+        // Freshly spread invisible broth sheen
+        labCtx.strokeStyle = "rgba(217, 119, 6, 0.25)";
+        labCtx.lineWidth = 2;
+        labCtx.beginPath();
+        labCtx.arc(dishCx, dishCy, dishR * 0.85, 0.2, 2.7);
+        labCtx.stroke();
+      }
+
+      // Quadrant marker cross on base of dish (bold marker pen lines visible through inverted base)
+      labCtx.strokeStyle = isBackFace ? "rgba(30, 41, 59, 0.72)" : (state.showGuides ? "rgba(15, 23, 42, 0.45)" : "rgba(148, 163, 184, 0.4)");
+      labCtx.lineWidth = isBackFace ? 2 : (state.showGuides ? 1.5 : 1);
+      labCtx.setLineDash(state.showGuides && !isBackFace ? [5, 4] : []);
+      labCtx.beginPath();
+      labCtx.moveTo(dishCx - dishR, dishCy);
+      labCtx.lineTo(dishCx + dishR, dishCy);
+      labCtx.moveTo(dishCx, dishCy - dishR);
+      labCtx.lineTo(dishCx, dishCy + dishR);
+      labCtx.stroke();
+      labCtx.setLineDash([]);
+
+      // 4. Clear Zones of Inhibition & 6 mm Filter Paper Discs
+      TREATMENTS.forEach(t => {
+        const pos = qCenters[t.id];
+        const isSelected = state.selectedDisc === t.id;
+
+        if (state.placedDiscs[t.id]) {
+          const { d1, d2 } = getSimulatedDiameters(t);
+          const meanD = (d1 + d2) / 2;
+          const targetR = (meanD / 2) * pxPerMm;
+          const discR = (6.0 / 2) * pxPerMm; // 6 mm filter paper disc
+
+          // Draw Clear Zone of Inhibition once incubated
+          if (state.incubationProgress > 0.05 && meanD > 6.0) {
+            const curZoneR = discR + (targetR - discR) * state.incubationProgress;
+            const rx = state.realisticVariation ? curZoneR * t.rxFactor : curZoneR;
+            const ry = state.realisticVariation ? curZoneR * t.ryFactor : curZoneR;
+
+            labCtx.save();
+            // Clear agar circle where bacteria could not grow
+            labCtx.fillStyle = "#fef9c3";
+            labCtx.beginPath();
+            labCtx.ellipse(pos.x, pos.y, rx, ry, 0, 0, Math.PI * 2);
+            labCtx.fill();
+
+            // Crisp zone edge ring
+            labCtx.strokeStyle = "rgba(161, 98, 7, 0.55)";
+            labCtx.lineWidth = 1.5;
+            labCtx.stroke();
+
+            // Optional diameter guide overlay
+            if (state.showGuides && state.incubationProgress >= 1) {
+              labCtx.strokeStyle = t.color;
+              labCtx.lineWidth = 1.8;
+              labCtx.setLineDash([4, 3]);
+              labCtx.beginPath();
+              labCtx.moveTo(pos.x - rx, pos.y);
+              labCtx.lineTo(pos.x + rx, pos.y);
+              labCtx.stroke();
+              labCtx.setLineDash([]);
+
+              labCtx.fillStyle = "#0f172a";
+              labCtx.font = "800 10.5px system-ui, sans-serif";
+              labCtx.textAlign = "center";
+              labCtx.fillText(`${meanD.toFixed(1)} mm`, pos.x, pos.y - ry - 7);
+            }
+            labCtx.restore();
+          }
+
+          // Drop animation scale
+          let scale = 1;
+          if (state.discDropAnim.id === t.id && state.discDropAnim.t > 0) {
+            scale = 1.45 - 0.45 * state.discDropAnim.t;
+          }
+
+          // 6 mm Filter Paper Disc
+          labCtx.save();
+          labCtx.translate(pos.x, pos.y);
+          labCtx.scale(scale, scale);
+
+          labCtx.fillStyle = "#ffffff";
+          labCtx.strokeStyle = isSelected ? "#0284c7" : t.color;
+          labCtx.lineWidth = isSelected ? 2.5 : 1.8;
+          labCtx.beginPath();
+          labCtx.arc(0, 0, discR, 0, Math.PI * 2);
+          labCtx.fill();
+          labCtx.stroke();
+
+          labCtx.fillStyle = "#0f172a";
+          labCtx.font = "800 9.5px system-ui, sans-serif";
+          labCtx.textAlign = "center";
+          labCtx.textBaseline = "middle";
+          labCtx.fillText(t.id === "control" ? "W" : pos.label, 0, 0);
+          labCtx.restore();
+        } else if (state.lawnSpread) {
+          // Empty target slot hint on agar
+          labCtx.save();
+          labCtx.strokeStyle = isSelected ? "#0284c7" : "rgba(100, 116, 139, 0.5)";
+          labCtx.lineWidth = isSelected ? 2 : 1.2;
+          labCtx.setLineDash([3, 3]);
+          labCtx.beginPath();
+          labCtx.arc(pos.x, pos.y, (6.0 / 2) * pxPerMm + 2, 0, Math.PI * 2);
+          labCtx.stroke();
+          labCtx.restore();
+        }
+
+        // Quadrant label near dish perimeter
+        const labelAngle = { control: -Math.PI * 0.75, antiA: -Math.PI * 0.25, antiB: Math.PI * 0.75, antiC: Math.PI * 0.25 }[t.id];
+        const lx = dishCx + Math.cos(labelAngle) * (dishR - 18);
+        const ly = dishCy + Math.sin(labelAngle) * (dishR - 18);
+        labCtx.fillStyle = t.color;
+        labCtx.font = "800 11px system-ui, sans-serif";
+        labCtx.textAlign = "center";
+        labCtx.textBaseline = "middle";
+        labCtx.fillText(t.id === "control" ? "Ctrl" : pos.label, lx, ly);
+      });
+
+      // 5. Two Adhesive Tape Strips (when taped & incubated)
+      if (state.tapedAndIncubated) {
+        labCtx.fillStyle = "rgba(226, 232, 240, 0.85)";
+        labCtx.strokeStyle = "#64748b";
+        labCtx.lineWidth = 1.2;
+        // Left tape strip
+        labCtx.fillRect(dishCx - dishR - 10, dishCy - 14, 18, 28);
+        labCtx.strokeRect(dishCx - dishR - 10, dishCy - 14, 18, 28);
+        // Right tape strip
+        labCtx.fillRect(dishCx + dishR - 8, dishCy - 14, 18, 28);
+        labCtx.strokeRect(dishCx + dishR - 8, dishCy - 14, 18, 28);
+      }
+
+      // Close Petri dish 3D flip transform before drawing un-squashed labels/badges
+      labCtx.restore();
+
+      // Dynamic Flip & Incubation Overlay Callouts around Petri Dish
+      if (state.incubatingAnim) {
+        let flipMsg = "";
+        if (state.dishFlipPhase === "taping") {
+          flipMsg = "Securing lid with 2 tape strips (allows O₂ in)...";
+        } else if (state.dishFlipPhase === "flipping_down") {
+          flipMsg = "↻ Flipping Petri dish upside down (inverted)...";
+        } else if (state.dishFlipPhase === "inverted_incubating") {
+          flipMsg = "INVERTED (Agar on top — condensation collects on lid below)";
+        } else if (state.dishFlipPhase === "flipping_up") {
+          flipMsg = "↺ Turning plate upright to measure clear zones...";
+        }
+        if (flipMsg) {
+          labCtx.save();
+          labCtx.font = "800 10.5px system-ui, sans-serif";
+          const pillW = Math.min(w - 28, labCtx.measureText(flipMsg).width + 22);
+          const pillX = dishCx - pillW / 2;
+          const pillY = dishCy - dishR - 38;
+          labCtx.fillStyle = isBackFace ? "#15803d" : "#0369a1";
+          labCtx.beginPath();
+          labCtx.roundRect(pillX, pillY, pillW, 24, 999);
+          labCtx.fill();
+          labCtx.fillStyle = "#ffffff";
+          labCtx.textAlign = "center";
+          labCtx.textBaseline = "middle";
+          labCtx.fillText(flipMsg, dishCx, pillY + 12);
+          labCtx.restore();
+        }
+      }
+
+      if (state.tapedAndIncubated) {
+        // Incubator Status Card (Top Right)
+        const cardW = 195;
+        const cardH = 66;
+        const cardX = w - cardW - 14;
+        const cardY = 14;
+        labCtx.fillStyle = "#ffffff";
+        labCtx.strokeStyle = "#16a34a";
+        labCtx.lineWidth = 1.5;
+        labCtx.beginPath();
+        labCtx.roundRect(cardX, cardY, cardW, cardH, 10);
+        labCtx.fill();
+        labCtx.stroke();
+
+        labCtx.fillStyle = "#14532d";
+        labCtx.font = "800 11px system-ui, sans-serif";
+        labCtx.textAlign = "left";
+        labCtx.fillText(isBackFace ? "🌡️ Incubator: 25 °C (Inverted ↻)" : "🌡️ Incubated: 25 °C (48 h)", cardX + 10, cardY + 18);
+
+        const hrs = Math.round(state.incubationProgress * 48);
+        labCtx.fillStyle = "#334155";
+        labCtx.font = "600 10.5px system-ui, sans-serif";
+        labCtx.fillText(`Time elapsed: ${hrs} / 48 hours`, cardX + 10, cardY + 35);
+
+        // Progress bar
+        labCtx.fillStyle = "#e2e8f0";
+        labCtx.fillRect(cardX + 10, cardY + 46, cardW - 20, 8);
+        labCtx.fillStyle = "#16a34a";
+        labCtx.fillRect(cardX + 10, cardY + 46, (cardW - 20) * state.incubationProgress, 8);
+      }
+
+      // 6. Spreader Animation during Step 2
+      if (state.spreaderAnim > 0) {
+        const sweepAngle = state.spreaderAnim * Math.PI * 4;
+        const sx = dishCx + Math.cos(sweepAngle) * (dishR * 0.45);
+        const sy = dishCy + Math.sin(sweepAngle) * (dishR * 0.45);
+        labCtx.strokeStyle = "#0284c7";
+        labCtx.lineWidth = 4;
+        labCtx.beginPath();
+        labCtx.moveTo(sx - 28, sy - 18);
+        labCtx.lineTo(sx, sy);
+        labCtx.lineTo(sx + 16, sy - 14);
+        labCtx.stroke();
+      }
+
+      // 6B. Interactive Inoculating Loop & Stainless-Steel Forceps (Idle Stands + Disinfection Animations)
+      // --- A. Inoculating Loop ---
+      let loopTipX = loopRestX;
+      let loopTipY = loopRestY + 42;
+      let loopAngle = Math.PI * 0.5; // pointing down in rest rack
+
+      if (state.toolAnim.active && (state.toolAnim.mode === "loop_step2" || state.toolAnim.mode === "loop_only")) {
+        const ph = state.toolAnim.phase;
+        const p = state.toolAnim.progress;
+        if (ph === "to_flame") {
+          loopTipX = lerp(loopRestX, flameTipX, p);
+          loopTipY = lerp(loopRestY + 42, flameTipY, p);
+          loopAngle = lerp(Math.PI * 0.5, Math.PI * 0.82, p);
+        } else if (ph === "heating") {
+          loopTipX = flameTipX + Math.sin(timeMs * 0.03) * 1.5;
+          loopTipY = flameTipY;
+          loopAngle = Math.PI * 0.82;
+        } else if (ph === "cooling") {
+          loopTipX = lerp(flameTipX, bunX + 34, p);
+          loopTipY = lerp(flameTipY, flameTipY - 26, p);
+          loopAngle = lerp(Math.PI * 0.82, Math.PI * 0.72, p);
+        } else if (ph === "to_dish") {
+          loopTipX = lerp(bunX + 34, dishCx, p);
+          loopTipY = lerp(flameTipY - 26, dishCy, p);
+          loopAngle = lerp(Math.PI * 0.72, Math.PI * 0.35, p);
+        } else if (ph === "spreading") {
+          const sw = p * Math.PI * 4;
+          loopTipX = dishCx + Math.cos(sw) * (dishR * 0.46);
+          loopTipY = dishCy + Math.sin(sw) * (dishR * 0.46);
+          loopAngle = Math.PI * 0.35;
+        }
+      }
+
+      // Loop rest stand
+      labCtx.fillStyle = "rgba(255, 255, 255, 0.85)";
+      labCtx.strokeStyle = state.hoverTool === "loop" ? "#0284c7" : "#94a3b8";
+      labCtx.lineWidth = state.hoverTool === "loop" ? 2.2 : 1.3;
+      labCtx.beginPath();
+      labCtx.roundRect(loopRestX - 34, loopRestY - 22, 68, 86, 9);
+      labCtx.fill();
+      labCtx.stroke();
+
+      labCtx.fillStyle = "#0f172a";
+      labCtx.font = "700 9.5px system-ui, sans-serif";
+      labCtx.textAlign = "center";
+      labCtx.textBaseline = "alphabetic";
+      labCtx.fillText("Inoculating", loopRestX, loopRestY - 8);
+      labCtx.fillText(state.loopSterilised ? "Loop ✓" : "Loop (Click)", loopRestX, loopRestY + 56);
+
+      // Draw Inoculating Loop Handle + Nichrome Wire + Wire Loop
+      labCtx.save();
+      labCtx.translate(loopTipX, loopTipY);
+      labCtx.rotate(loopAngle);
+
+      // Heat aura around nichrome wire when glowing in flame
+      if (state.toolAnim.heatGlow > 0.05) {
+        const g = state.toolAnim.heatGlow;
+        const grad = labCtx.createRadialGradient(0, 0, 2, 0, 0, 24);
+        grad.addColorStop(0, `rgba(255, 237, 74, ${0.85 * g})`);
+        grad.addColorStop(0.45, `rgba(249, 115, 22, ${0.65 * g})`);
+        grad.addColorStop(1, "rgba(239, 68, 68, 0)");
+        labCtx.fillStyle = grad;
+        labCtx.beginPath();
+        labCtx.arc(0, 0, 24, 0, Math.PI * 2);
+        labCtx.fill();
+      }
+
+      // Insulated handle (backwards from -26 to -66)
+      labCtx.strokeStyle = "#1e293b";
+      labCtx.lineWidth = 5;
+      labCtx.lineCap = "round";
+      labCtx.beginPath();
+      labCtx.moveTo(-26, 0);
+      labCtx.lineTo(-64, 0);
+      labCtx.stroke();
+
+      // Nichrome wire shaft (-26 to -5) & circular wire loop (radius 5 at 0,0)
+      const wireColor = state.toolAnim.heatGlow > 0.05
+        ? `rgb(${Math.round(100 + 155 * state.toolAnim.heatGlow)}, ${Math.round(116 + 45 * state.toolAnim.heatGlow)}, ${Math.round(139 * (1 - state.toolAnim.heatGlow))})`
+        : "#475569";
+      labCtx.strokeStyle = wireColor;
+      labCtx.lineWidth = 2.2;
+      labCtx.beginPath();
+      labCtx.moveTo(-26, 0);
+      labCtx.lineTo(-5, 0);
+      labCtx.stroke();
+
+      labCtx.beginPath();
+      labCtx.arc(0, 0, 5, 0, Math.PI * 2);
+      labCtx.stroke();
+      labCtx.restore();
+
+      // --- B. Stainless-Steel Forceps ---
+      let fTipX = forcepsRestX;
+      let fTipY = forcepsRestY + 42;
+      let fAngle = Math.PI * 0.5;
+      let carryingDisc = null;
+
+      if (state.toolAnim.active && (state.toolAnim.mode === "forceps_step3" || state.toolAnim.mode === "forceps_only")) {
+        const ph = state.toolAnim.phase;
+        const p = state.toolAnim.progress;
+        const trayIdx = TREATMENTS.findIndex(t => t.id === (state.toolAnim.targetDiscId || state.selectedDisc));
+        const trayDotY = discTrayY - 36 + Math.max(0, trayIdx) * 24;
+
+        if (ph === "to_ethanol") {
+          fTipX = lerp(forcepsRestX, ethX, p);
+          fTipY = lerp(forcepsRestY + 42, ethBaseY - 48, p);
+          fAngle = Math.PI * 0.5;
+        } else if (ph === "ethanol_dip") {
+          fTipX = ethX;
+          fTipY = ethBaseY - 48 + Math.sin(p * Math.PI) * 26;
+          fAngle = Math.PI * 0.5;
+        } else if (ph === "flame_pass") {
+          fTipX = lerp(ethX, flameTipX, Math.sin(p * Math.PI));
+          fTipY = lerp(ethBaseY - 48, flameTipY + 4, Math.sin(p * Math.PI));
+          fAngle = lerp(Math.PI * 0.5, Math.PI * 0.85, Math.sin(p * Math.PI));
+        } else if (ph === "pick_disc") {
+          fTipX = lerp(ethX, discTrayX, p);
+          fTipY = lerp(ethBaseY - 48, trayDotY, p);
+          fAngle = lerp(Math.PI * 0.5, Math.PI * 0.15, p);
+          if (p > 0.65) carryingDisc = state.toolAnim.targetDiscId;
+        } else if (ph === "place_disc") {
+          const qPos = qCenters[state.toolAnim.targetDiscId];
+          fTipX = lerp(discTrayX, qPos.x, p);
+          fTipY = lerp(trayDotY, qPos.y, p);
+          fAngle = Math.PI * 0.25;
+          carryingDisc = state.toolAnim.targetDiscId;
+        }
+      }
+
+      // Forceps rest stand
+      labCtx.fillStyle = "rgba(255, 255, 255, 0.85)";
+      labCtx.strokeStyle = state.hoverTool === "forceps" ? "#0284c7" : "#94a3b8";
+      labCtx.lineWidth = state.hoverTool === "forceps" ? 2.2 : 1.3;
+      labCtx.beginPath();
+      labCtx.roundRect(forcepsRestX - 34, forcepsRestY - 22, 68, 86, 9);
+      labCtx.fill();
+      labCtx.stroke();
+
+      labCtx.fillStyle = "#0f172a";
+      labCtx.font = "700 9.5px system-ui, sans-serif";
+      labCtx.textAlign = "center";
+      labCtx.textBaseline = "alphabetic";
+      labCtx.fillText("Stainless", forcepsRestX, forcepsRestY - 8);
+      labCtx.fillText(state.forcepsSterilised ? "Forceps ✓" : "Forceps (Click)", forcepsRestX, forcepsRestY + 56);
+
+      // Draw Stainless-Steel Forceps
+      labCtx.save();
+      labCtx.translate(fTipX, fTipY);
+      labCtx.rotate(fAngle);
+
+      // Brief translucent blue ethanol ignition flash on forceps tips
+      if (state.toolAnim.ethanolFlash > 0.05) {
+        const fl = state.toolAnim.ethanolFlash;
+        const fGrad = labCtx.createRadialGradient(0, 0, 2, 0, 0, 26);
+        fGrad.addColorStop(0, `rgba(125, 211, 252, ${0.95 * fl})`);
+        fGrad.addColorStop(0.55, `rgba(2, 132, 199, ${0.65 * fl})`);
+        fGrad.addColorStop(1, "rgba(14, 165, 233, 0)");
+        labCtx.fillStyle = fGrad;
+        labCtx.beginPath();
+        labCtx.arc(0, 0, 26, 0, Math.PI * 2);
+        labCtx.fill();
+      }
+
+      // Two hinged steel blades meeting at (0, 0)
+      labCtx.strokeStyle = "#334155";
+      labCtx.lineWidth = 2.4;
+      labCtx.lineCap = "round";
+      labCtx.beginPath();
+      labCtx.moveTo(-54, -4);
+      labCtx.lineTo(0, -1.5);
+      labCtx.moveTo(-54, 4);
+      labCtx.lineTo(0, 1.5);
+      labCtx.stroke();
+
+      // Ethanol liquid sheen on tips after dipping in beaker
+      if (state.toolAnim.ethanolCoat > 0.05) {
+        labCtx.strokeStyle = `rgba(56, 189, 248, ${0.9 * state.toolAnim.ethanolCoat})`;
+        labCtx.lineWidth = 3.5;
+        labCtx.beginPath();
+        labCtx.moveTo(-16, -2);
+        labCtx.lineTo(0, 0);
+        labCtx.lineTo(-16, 2);
+        labCtx.stroke();
+      }
+
+      // Carried 6 mm filter paper disc held in forceps tips
+      if (carryingDisc) {
+        const cObj = TREATMENTS.find(t => t.id === carryingDisc);
+        const discR = (6.0 / 2) * pxPerMm;
+        labCtx.fillStyle = "#ffffff";
+        labCtx.strokeStyle = cObj ? cObj.color : "#0284c7";
+        labCtx.lineWidth = 1.8;
+        labCtx.beginPath();
+        labCtx.arc(4, 0, discR, 0, Math.PI * 2);
+        labCtx.fill();
+        labCtx.stroke();
+      }
+
+      labCtx.restore();
+
+      // Floating Status Callout Pill when Sterilising Loop or Forceps
+      if (state.toolAnim.active && state.toolAnim.statusLabel) {
+        const badgeText = state.toolAnim.statusLabel;
+        labCtx.save();
+        labCtx.font = "800 11px system-ui, sans-serif";
+        const tw = Math.min(w - 28, labCtx.measureText(badgeText).width + 24);
+        const bxPill = Math.max(14, (w - tw) / 2);
+        const byPill = h - 44;
+        labCtx.fillStyle = state.toolAnim.heatGlow > 0.1 ? "#9a3412" : "#0369a1";
+        labCtx.beginPath();
+        labCtx.roundRect(bxPill, byPill, tw, 28, 999);
+        labCtx.fill();
+        labCtx.fillStyle = "#ffffff";
+        labCtx.textAlign = "center";
+        labCtx.textBaseline = "middle";
+        labCtx.fillText(badgeText, bxPill + tw / 2, byPill + 14);
+        labCtx.restore();
+      }
+
+      // 7. Draggable & Rotatable Transparent Millimetre Ruler (0–40 mm)
+      if (!state.ruler.initialized) {
+        state.ruler.x = dishCx;
+        state.ruler.y = dishCy + dishR + 34;
+        state.ruler.initialized = true;
+      }
+
+      const rulerLenPx = 40 * pxPerMm;
+      const rulerH = 34;
+
+      labCtx.save();
+      labCtx.translate(state.ruler.x, state.ruler.y);
+      labCtx.rotate(state.ruler.angle);
+
+      // Transparent acrylic ruler body
+      labCtx.fillStyle = "rgba(255, 255, 255, 0.72)";
+      labCtx.strokeStyle = "#0284c7";
+      labCtx.lineWidth = 1.6;
+      labCtx.beginPath();
+      labCtx.roundRect(-rulerLenPx / 2 - 14, -rulerH / 2, rulerLenPx + 28, rulerH, 6);
+      labCtx.fill();
+      labCtx.stroke();
+
+      // Millimetre ticks (0 to 40 mm)
+      labCtx.strokeStyle = "#0f172a";
+      labCtx.fillStyle = "#0f172a";
+      labCtx.font = "700 8.5px monospace";
+      labCtx.textAlign = "center";
+      labCtx.textBaseline = "top";
+
+      for (let mm = 0; mm <= 40; mm++) {
+        const tx = -rulerLenPx / 2 + mm * pxPerMm;
+        const isMajor = mm % 10 === 0;
+        const isMid = mm % 5 === 0;
+        const tickLen = isMajor ? 13 : (isMid ? 9 : 5);
+
+        labCtx.lineWidth = isMajor ? 1.4 : 0.9;
+        labCtx.beginPath();
+        labCtx.moveTo(tx, -rulerH / 2);
+        labCtx.lineTo(tx, -rulerH / 2 + tickLen);
+        labCtx.stroke();
+
+        if (isMajor) {
+          labCtx.fillText(`${mm}`, tx, -rulerH / 2 + 14);
+        }
+      }
+
+      // Rotation handle on right end of ruler
+      const handleX = rulerLenPx / 2 + 24;
+      labCtx.fillStyle = "#0284c7";
+      labCtx.beginPath();
+      labCtx.arc(handleX, 0, 9, 0, Math.PI * 2);
+      labCtx.fill();
+      labCtx.fillStyle = "#ffffff";
+      labCtx.font = "800 10px sans-serif";
+      labCtx.textBaseline = "middle";
+      labCtx.fillText("↻", handleX, 0);
+
+      labCtx.restore();
+
+      // Legend bottom-right
+      labCtx.fillStyle = "rgba(255,255,255,0.85)";
+      labCtx.beginPath();
+      labCtx.roundRect(w - 210, h - 42, 196, 28, 7);
+      labCtx.fill();
+      labCtx.fillStyle = "#334155";
+      labCtx.font = "600 10.5px system-ui, sans-serif";
+      labCtx.textAlign = "center";
+      labCtx.textBaseline = "middle";
+      labCtx.fillText("Drag ruler to measure • Drag ↻ to rotate", w - 112, h - 28);
+
+      labCtx.restore();
+    }
+
+    /* =========================================================
+       8. POINTER INTERACTION FOR RULER & DISC SELECTION
+       ========================================================= */
+    function getPointerPos(evt) {
+      const rect = labCanvas.getBoundingClientRect();
+      const clientX = evt.touches ? evt.touches[0].clientX : evt.clientX;
+      const clientY = evt.touches ? evt.touches[0].clientY : evt.clientY;
+      return {
+        x: clientX - rect.left,
+        y: clientY - rect.top
+      };
+    }
+
+    labCanvas.addEventListener("pointerdown", evt => {
+      const { x, y } = getPointerPos(evt);
+      const rect = labCanvas.getBoundingClientRect();
+      const { dishCx, dishCy, dishR, pxPerMm } = getDishGeometry(rect.width, rect.height);
+      const rulerLenPx = 40 * pxPerMm;
+
+      // Transform pointer into ruler local coordinates
+      const dx = x - state.ruler.x;
+      const dy = y - state.ruler.y;
+      const cos = Math.cos(-state.ruler.angle);
+      const sin = Math.sin(-state.ruler.angle);
+      const lx = dx * cos - dy * sin;
+      const ly = dx * sin + dy * cos;
+
+      // Check rotation handle hit
+      const handleX = rulerLenPx / 2 + 24;
+      if (Math.hypot(lx - handleX, ly) <= 16) {
+        state.ruler.rotating = true;
+        labCanvas.setPointerCapture(evt.pointerId);
+        return;
+      }
+
+      // Check ruler body hit
+      if (Math.abs(lx) <= rulerLenPx / 2 + 16 && Math.abs(ly) <= 20) {
+        state.ruler.dragging = true;
+        state.ruler.dragOffsetX = dx;
+        state.ruler.dragOffsetY = dy;
+        labCanvas.setPointerCapture(evt.pointerId);
+        return;
+      }
+
+      // Check bench tools hitboxes (Bunsen burner, Ethanol beaker, Inoculating loop, Forceps, Disc tray)
+      const tools = getBenchToolGeometry(rect.width, rect.height);
+      if (Math.abs(x - tools.bunX) <= 42 && y >= tools.bunBaseY - 180 && y <= tools.bunBaseY + 24) {
+        if (!state.bunsenLit) {
+          state.benchDisinfected = true;
+          state.bunsenLit = true;
+          updateChecklistAndGuidance();
+        } else if (!state.lawnSpread) {
+          runLoopDisinfection(true);
+        } else {
+          runLoopDisinfection(false);
+        }
+        return;
+      }
+
+      if (Math.abs(x - tools.ethX) <= 32 && y >= tools.ethBaseY - 68 && y <= tools.ethBaseY + 26) {
+        if (state.lawnSpread && !allDiscsPlaced()) {
+          placeDisc(state.selectedDisc);
+        } else {
+          runForcepsDisinfection(null);
+        }
+        return;
+      }
+
+      if (Math.abs(x - tools.loopRestX) <= 36 && Math.abs(y - (tools.loopRestY + 20)) <= 45) {
+        if (!state.lawnSpread) {
+          runLoopDisinfection(true);
+        } else {
+          runLoopDisinfection(false);
+        }
+        return;
+      }
+
+      if (Math.abs(x - tools.forcepsRestX) <= 36 && Math.abs(y - (tools.forcepsRestY + 20)) <= 45) {
+        if (state.lawnSpread && !allDiscsPlaced()) {
+          placeDisc(state.selectedDisc);
+        } else {
+          runForcepsDisinfection(null);
+        }
+        return;
+      }
+
+      if (Math.abs(x - tools.discTrayX) <= 26 && Math.abs(y - tools.discTrayY) <= 56) {
+        const idx = Math.floor((y - (tools.discTrayY - 48)) / 24);
+        if (idx >= 0 && idx < TREATMENTS.length) {
+          state.selectedDisc = TREATMENTS[idx].id;
+          updateChecklistAndGuidance();
+        }
+        return;
+      }
+
+      // Otherwise check if user clicked a Petri dish quadrant / disc
+      const qCenters = getQuadrantCenters(dishCx, dishCy, dishR);
+      for (const t of TREATMENTS) {
+        const pos = qCenters[t.id];
+        if (Math.hypot(x - pos.x, y - pos.y) <= dishR * 0.42) {
+          state.selectedDisc = t.id;
+          if (state.lawnSpread && !state.placedDiscs[t.id]) {
+            placeDisc(t.id);
+          } else {
+            updateChecklistAndGuidance();
+          }
+          break;
+        }
+      }
+    });
+
+    labCanvas.addEventListener("pointermove", evt => {
+      const { x, y } = getPointerPos(evt);
+      if (state.ruler.dragging || state.ruler.rotating) {
+        if (state.ruler.rotating) {
+          state.ruler.angle = Math.atan2(y - state.ruler.y, x - state.ruler.x);
+          const deg = Math.round(((state.ruler.angle * 180) / Math.PI + 360) % 360);
+          rulerReadout.textContent = `Ruler Angle: ${deg}°`;
+        } else if (state.ruler.dragging) {
+          state.ruler.x = x - state.ruler.dragOffsetX;
+          state.ruler.y = y - state.ruler.dragOffsetY;
+        }
+        return;
+      }
+
+      // Update hover highlight for interactive bench apparatus
+      const rect = labCanvas.getBoundingClientRect();
+      const tools = getBenchToolGeometry(rect.width, rect.height);
+      if (Math.abs(x - tools.bunX) <= 42 && y >= tools.bunBaseY - 180 && y <= tools.bunBaseY + 24) {
+        state.hoverTool = "bunsen";
+        labCanvas.style.cursor = "pointer";
+      } else if (Math.abs(x - tools.ethX) <= 32 && y >= tools.ethBaseY - 68 && y <= tools.ethBaseY + 26) {
+        state.hoverTool = "ethanol";
+        labCanvas.style.cursor = "pointer";
+      } else if (Math.abs(x - tools.loopRestX) <= 36 && Math.abs(y - (tools.loopRestY + 20)) <= 45) {
+        state.hoverTool = "loop";
+        labCanvas.style.cursor = "pointer";
+      } else if (Math.abs(x - tools.forcepsRestX) <= 36 && Math.abs(y - (tools.forcepsRestY + 20)) <= 45) {
+        state.hoverTool = "forceps";
+        labCanvas.style.cursor = "pointer";
+      } else {
+        state.hoverTool = null;
+        labCanvas.style.cursor = "grab";
+      }
+    });
+
+    labCanvas.addEventListener("pointerup", () => {
+      state.ruler.dragging = false;
+      state.ruler.rotating = false;
+    });
+
+    /* =========================================================
+       9. EXAM QUESTION PRACTISE MODAL & SELF-MARKING
+       ========================================================= */
+    const QUESTION_KEYWORDS = {
+      1: [
+        { words: ["oxygen", "air"], label: "Oxygen / air entry" },
+        { words: ["anaerobic", "pathogen", "harmful"], label: "Prevents anaerobic pathogen growth" },
+        { words: ["condensation", "drip", "drop", "water"], label: "Stops condensation dripping onto agar" }
+      ],
+      2: [
+        { words: ["pathogen", "harmful", "dangerous", "human"], label: "Human pathogens grow at 37 °C" },
+        { words: ["25", "body temperature", "risk", "safe"], label: "25 °C reduces health risk in school" }
+      ],
+      3: [
+        { words: ["11"], label: "Radius = 11 mm" },
+        { words: ["380", "379.9", "380.1"], label: "Area ≈ 380 mm²" }
+      ],
+      4: [
+        { words: ["control", "compare", "comparison"], label: "Control for comparison" },
+        { words: ["flame", "bunsen", "red-hot", "steril"], label: "Flaming equipment / sterile updraft" },
+        { words: ["45", "lid", "disinfect", "wipe"], label: "Lifting lid slightly (45°) or disinfecting bench" }
+      ]
+    };
+
+    btnOpenExam.addEventListener("click", () => {
+      examModal.classList.add("open");
+    });
+
+    btnCloseExam.addEventListener("click", () => {
+      examModal.classList.remove("open");
+    });
+
+    examModal.addEventListener("click", evt => {
+      if (evt.target === examModal) {
+        examModal.classList.remove("open");
+        return;
+      }
+      const btn = evt.target.closest(".btn-check-ms");
+      if (!btn) return;
+
+      const card = btn.closest(".exam-q-card");
+      const qNum = Number(card.dataset.q);
+      const userText = card.querySelector(".exam-textarea").value.toLowerCase();
+      const msBox = card.querySelector(".mark-scheme-box");
+      const kwDiv = card.querySelector(".kw-feedback");
+
+      msBox.classList.add("visible");
+
+      const criteria = QUESTION_KEYWORDS[qNum] || [];
+      const matched = criteria.filter(c => c.words.some(w => userText.includes(w)));
+
+      if (!userText.trim()) {
+        kwDiv.textContent = "Tip: Write your own attempt in the box above before checking to test your recall!";
+      } else {
+        kwDiv.textContent = `Automated Keyword Check: Matched ${matched.length} of ${criteria.length} key marking ideas (${matched.map(m => m.label).join(", ") || "review marking points above"}).`;
+      }
+    });
+
+    /* =========================================================
+       10. INITIALISATION & ANIMATION LOOP
+       ========================================================= */
+    function init() {
+      // Ensure optional view checkboxes start unticked on load
+      chkGuides.checked = false;
+      chkVariation.checked = false;
+      state.showGuides = false;
+      state.realisticVariation = false;
+
+      renderResultsTable();
+      renderGraph();
+      updateChecklistAndGuidance();
+
+      window.addEventListener("resize", () => {
+        state.ruler.initialized = false;
+        renderGraph();
+      });
+
+      function loop(now) {
+        renderLab(now);
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    }
+
+    window.addEventListener("load", init);
+  } catch (err) {
+    console.error("Simulation initialisation error:", err);
+  }
+})();
+</script>
+</body>
+</html>
